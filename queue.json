@@ -1254,7 +1254,7 @@
   },
   {
     "slug": "063-blenderbottle-classic-v2",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B084PVQGH1?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/e0/2c/9b/e02c9b3e9d2d89cbe995596dbd021996.jpg",
     "board_id": "1110207814332816389",
@@ -1265,7 +1265,9 @@
     "description": "BlenderBottle Classic V2 – a practical gym bag essential for everyday training.\n\nWerbung | Affiliate-Link\n\n#GymEssentials #GymBag #FitnessGear #WhatsInMyGymBag #GymAccessories",
     "layout": "product",
     "style": "minimal",
-    "variant": 3
+    "variant": 3,
+    "posted_at": "2026-11-29",
+    "pin_id": "1110207745681524463"
   },
   {
     "slug": "055-blush-pink-wide-leg-yoga-pants",
