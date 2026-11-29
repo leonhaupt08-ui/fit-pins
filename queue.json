@@ -1339,7 +1339,7 @@
   },
   {
     "slug": "057-blackroll-foam-roller",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B003BP5AGA?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/e7/b2/fe/e7b2feb29e5816ea473b81679074a0e9.jpg",
     "board_id": "1110207814332816389",
@@ -1350,7 +1350,9 @@
     "description": "BLACKROLL Foam Roller – a simple tool for your rest day and post-workout routine.\n\nWerbung | Affiliate-Link\n\n#RestDay #Recovery #SelfCare #GymEssentials #MobilityWork",
     "layout": "product",
     "style": "color",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-11-29",
+    "pin_id": "1110207745681558009"
   },
   {
     "slug": "03-ribbed-long-sleeve-men-v2",
