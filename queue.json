@@ -1231,7 +1231,7 @@
   },
   {
     "slug": "168-gym-bag-essentials",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://leonhaupt08-ui.github.io/fit-pins/blog/gym-bag-checklist/",
     "layout": "collage",
     "images": [
@@ -1248,7 +1248,9 @@
     "title": "Gym Bag Essentials | What's in My Gym Bag Checklist",
     "description": "Gym bag essentials – the complete checklist: a duffel with shoe compartment, shaker, headphones, lifting straps and everything else you need for training.\n\nWerbung | Affiliate-Link\n\n#GymBagEssentials #WhatsInMyGymBag #GymEssentials #GymBag #FitnessGear",
     "style": "cream",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-11-29",
+    "pin_id": "1110207745681516463"
   },
   {
     "slug": "063-blenderbottle-classic-v2",
