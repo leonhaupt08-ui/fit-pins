@@ -1271,7 +1271,7 @@
   },
   {
     "slug": "055-blush-pink-wide-leg-yoga-pants",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0H49T8FQ2?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/04/c9/c5/04c9c5627b039c970fb353c7d2980d84.jpg",
     "board_id": "1110207814332818580",
@@ -1282,7 +1282,9 @@
     "description": "Blush Pink Wide-Leg Yoga Pants – easy to style with a sports bra, crop top or oversized tee for the gym, yoga and everyday athleisure.\n\nWerbung | Affiliate-Link\n\n#LeggingsOutfit #GymLeggings #WorkoutOutfit #Athleisure #GymOutfitWomen",
     "layout": "product",
     "style": "cream",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-11-29",
+    "pin_id": "1110207745681534195"
   },
   {
     "slug": "01-grey-sweatpants-outfit-v2",
