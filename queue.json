@@ -1305,7 +1305,7 @@
   },
   {
     "slug": "056-men-s-grey-oversized-gym-tee",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0C81SNDSR?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/2b/53/db/2b53dbc1c76941265cd4509e149ebc34.jpg",
     "board_id": "1110207814332820701",
@@ -1316,7 +1316,9 @@
     "description": "Men's Grey Oversized Gym Tee – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "layout": "product",
     "style": "dark",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-11-29",
+    "pin_id": "1110207745681546243"
   },
   {
     "slug": "02-black-leggings-gym-outfit-v2",
