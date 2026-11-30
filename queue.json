@@ -1509,7 +1509,7 @@
   },
   {
     "slug": "062-men-s-half-zip-long-sleeve-training-shir",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0CJCCLQW5?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/83/5f/d4/835fd4fbc4fc373e8b3819732127a145.jpg",
     "board_id": "1110207814332820701",
@@ -1520,7 +1520,9 @@
     "description": "Men's Half-Zip Long Sleeve Training Shirt – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "layout": "product",
     "style": "color",
-    "variant": 5
+    "variant": 5,
+    "posted_at": "2026-11-30",
+    "pin_id": "1110207745681631467"
   },
   {
     "slug": "08-black-workout-set-women-v2",
