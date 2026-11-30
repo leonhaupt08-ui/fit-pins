@@ -1441,7 +1441,7 @@
   },
   {
     "slug": "060-harbinger-pro-workout-gloves",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0D4TB8WVK?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/8d/e4/8e/8de48ef7a1c8ac1079016c845f2f1ba4.jpg",
     "board_id": "1110207814332816389",
@@ -1452,7 +1452,9 @@
     "description": "Harbinger Pro Workout Gloves – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "dark",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-11-30",
+    "pin_id": "1110207745681608789"
   },
   {
     "slug": "06-grey-3-piece-gym-set-women-v2",
