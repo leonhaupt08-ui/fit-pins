@@ -1543,7 +1543,7 @@
   },
   {
     "slug": "064-black-high-waisted-yoga-leggings",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07P3H8XT5?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/88/7d/13/887d132abda48ad87a585b3467d87b74.jpg",
     "board_id": "1110207814332818580",
@@ -1554,7 +1554,9 @@
     "description": "Black High-Waisted Yoga Leggings – easy to style with a sports bra, crop top or oversized tee for the gym, yoga and everyday athleisure.\n\nWerbung | Affiliate-Link\n\n#LeggingsOutfit #GymLeggings #WorkoutOutfit #Athleisure #GymOutfitWomen",
     "layout": "product",
     "style": "minimal",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-12-01",
+    "pin_id": "1110207745681667954"
   },
   {
     "slug": "09-compression-shirts-men-v2",
