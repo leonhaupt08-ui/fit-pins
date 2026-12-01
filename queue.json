@@ -1645,7 +1645,7 @@
   },
   {
     "slug": "067-burgundy-gym-outfit",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0G5QQHHJ4?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/e0/a5/bc/e0a5bcccdf0f12f9416c9ea59f8d78ca.jpg",
     "board_id": "1110207814332818565",
@@ -1656,7 +1656,9 @@
     "description": "Burgundy Gym Outfit for women – a matching workout set that looks put together in the gym and on the way there. Style it with white sneakers and a zip jacket.\n\nWerbung | Affiliate-Link\n\n#MatchingSet #GymOutfitWomen #WorkoutSet #Activewear #GymOutfit",
     "position": "center 30%",
     "style": "darkphoto",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-12-01",
+    "pin_id": "1110207745681697016"
   },
   {
     "slug": "12-black-leggings-with-pockets-v2",
