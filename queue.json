@@ -1577,7 +1577,7 @@
   },
   {
     "slug": "065-under-armour-grey-long-sleeve-shirt",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B00KHTNOGQ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/8b/10/39/8b1039b15575d44239e486dc51fb048b.jpg",
     "board_id": "1110207814332820701",
@@ -1588,7 +1588,9 @@
     "description": "Under Armour Grey Long Sleeve Shirt for men – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "layout": "product",
     "style": "cream",
-    "variant": 0
+    "variant": 0,
+    "posted_at": "2026-12-01",
+    "pin_id": "1110207745681673936"
   },
   {
     "slug": "10-grey-running-shorts-women-v2",
