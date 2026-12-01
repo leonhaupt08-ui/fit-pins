@@ -1679,7 +1679,7 @@
   },
   {
     "slug": "068-men-s-charcoal-half-zip-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B08768P5HC?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/e9/36/e1/e936e10e96deb21852a29e594716b15b.jpg",
     "board_id": "1110207814332820701",
@@ -1690,7 +1690,9 @@
     "description": "Men's Charcoal Half-Zip Top – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "layout": "product",
     "style": "color",
-    "variant": 3
+    "variant": 3,
+    "posted_at": "2026-12-01",
+    "pin_id": "1110207745681708400"
   },
   {
     "slug": "13-black-gym-tshirt-men-v2",
