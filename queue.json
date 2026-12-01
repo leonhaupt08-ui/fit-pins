@@ -1611,7 +1611,7 @@
   },
   {
     "slug": "066-gym-duffel-bag-with-shoe-compartment",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0C5YXZXWD?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/e7/30/c8/e730c898e3bf5d44d5e324adfb834c45.jpg",
     "board_id": "1110207814332816389",
@@ -1622,7 +1622,9 @@
     "description": "Gym Duffel Bag with Shoe Compartment – a practical gym bag essential for everyday training.\n\nWerbung | Affiliate-Link\n\n#GymEssentials #GymBag #FitnessGear #WhatsInMyGymBag #GymAccessories",
     "layout": "product",
     "style": "dark",
-    "variant": 2
+    "variant": 2,
+    "posted_at": "2026-12-01",
+    "pin_id": "1110207745681685236"
   },
   {
     "slug": "11-black-training-tshirt-men-v2",
