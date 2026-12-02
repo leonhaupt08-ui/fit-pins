@@ -1713,7 +1713,7 @@
   },
   {
     "slug": "069-sports-headbands-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0BWY43D8K?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/43/af/01/43af01836974db10e9fad5d3649b6ae5.jpg",
     "board_id": "1110207814332816389",
@@ -1724,7 +1724,9 @@
     "description": "Sports Headbands Set – a practical gym bag essential for everyday training.\n\nWerbung | Affiliate-Link\n\n#GymEssentials #GymBag #FitnessGear #WhatsInMyGymBag #GymAccessories",
     "layout": "product",
     "style": "minimal",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-12-02",
+    "pin_id": "1110207745681743097"
   },
   {
     "slug": "14-quarter-zip-top-men-v2",
