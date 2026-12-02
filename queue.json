@@ -1815,7 +1815,7 @@
   },
   {
     "slug": "072-running-belt",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07WH7JH6W?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/30/8f/68/308f6817e2f53df4c13b7bea60e49a22.jpg",
     "board_id": "1110207814332816389",
@@ -1826,7 +1826,9 @@
     "description": "Running Belt – a practical gym bag essential for everyday training.\n\nWerbung | Affiliate-Link\n\n#GymEssentials #GymBag #FitnessGear #WhatsInMyGymBag #GymAccessories",
     "layout": "product",
     "style": "color",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-12-02",
+    "pin_id": "1110207745681771228"
   },
   {
     "slug": "017-men-s-running-jacket-v2",
