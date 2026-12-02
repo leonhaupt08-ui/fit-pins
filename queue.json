@@ -1849,7 +1849,7 @@
   },
   {
     "slug": "073-leopard-print-workout-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0H5W6HCFY?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/4e/f2/1f/4ef21fe0ba252ea32f5cfa63e0c7b3ef.jpg",
     "board_id": "1110207814332818565",
@@ -1860,7 +1860,9 @@
     "description": "Leopard Print Workout Set for women – a matching workout set that looks put together in the gym and on the way there. Style it with white sneakers and a zip jacket.\n\nWerbung | Affiliate-Link\n\n#MatchingSet #GymOutfitWomen #WorkoutSet #Activewear #GymOutfit",
     "layout": "product",
     "style": "cream",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-12-02",
+    "pin_id": "1110207745681783743"
   },
   {
     "slug": "018-epsom-salt-magnesium-sulfate-v2",
