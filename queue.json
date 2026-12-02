@@ -1747,7 +1747,7 @@
   },
   {
     "slug": "070-brown-halter-workout-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0H7X56WCY?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/0e/3b/92/0e3b92a4c6a549f6da159451619f9be0.jpg",
     "board_id": "1110207814332850044",
@@ -1758,7 +1758,9 @@
     "description": "Brown Halter Workout Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #SportsBra #WorkoutOutfit #GymOutfitWomen #Activewear",
     "layout": "product",
     "style": "cream",
-    "variant": 6
+    "variant": 6,
+    "posted_at": "2026-12-02",
+    "pin_id": "1110207745681749693"
   },
   {
     "slug": "15-black-leggings-autumn-outfit-v2",
