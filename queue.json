@@ -1985,7 +1985,7 @@
   },
   {
     "slug": "077-men-s-white-tee-shorts-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0H75S7ZM9?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/78/77/c0/7877c0bce27eb269f1e2c1512e7e45d6.jpg",
     "board_id": "1110207814332820701",
@@ -1996,7 +1996,9 @@
     "description": "Men's White Tee & Shorts Set – a complete matching outfit for men. No styling needed: put it on and go.\n\nWerbung | Affiliate-Link\n\n#MensOutfit #MatchingSet #GymOutfitMen #Athleisure #MensFashion",
     "layout": "product",
     "style": "cream",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-12-03",
+    "pin_id": "1110207745681849413"
   },
   {
     "slug": "022-women-s-thermal-long-sleeve-tops-v2",
