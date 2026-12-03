@@ -1917,7 +1917,7 @@
   },
   {
     "slug": "075-lifting-gloves-with-wrist-support",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07KQP1X5T?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/86/1e/22/861e22eef7c043040050457c53f2a9b2.jpg",
     "board_id": "1110207814332816389",
@@ -1928,7 +1928,9 @@
     "description": "Lifting Gloves with Wrist Support – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "cream",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-12-03",
+    "pin_id": "1110207745681827606"
   },
   {
     "slug": "020-men-s-compression-shorts-3-pack-v2",
