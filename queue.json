@@ -1951,7 +1951,7 @@
   },
   {
     "slug": "076-pink-baggy-joggers",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GVKT9YHX?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/49/b6/76/49b676346d7735ab24e9f8f04ba25745.jpg",
     "board_id": "1110207814332818565",
@@ -1962,7 +1962,9 @@
     "description": "Pink Baggy Joggers for women – comfortable for workouts, errands and lazy days. Combine with a fitted top and sneakers.\n\nWerbung | Affiliate-Link\n\n#AthleisureOutfit #WorkoutOutfit #ComfyOutfit #GymOutfitWomen #Activewear",
     "layout": "product",
     "style": "color",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-12-03",
+    "pin_id": "1110207745681837550"
   },
   {
     "slug": "021-running-phone-armband-v2",
