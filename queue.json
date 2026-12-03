@@ -1883,7 +1883,7 @@
   },
   {
     "slug": "074-men-s-lightweight-hoodies",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B091YJ2TBJ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/d6/9b/26/d69b263199b0f4de627bb64998f343f4.jpg",
     "board_id": "1110207814332820701",
@@ -1894,7 +1894,9 @@
     "description": "Men's Lightweight Hoodies – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "layout": "product",
     "style": "color",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-12-03",
+    "pin_id": "1110207745681819873"
   },
   {
     "slug": "019-black-seamless-squat-proof-leggings-v2",
