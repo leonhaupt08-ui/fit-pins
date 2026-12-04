@@ -2121,7 +2121,7 @@
   },
   {
     "slug": "081-gym-duffel-bag-with-wet-pocket",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07P8R34H7?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/73/64/a4/7364a4bf3014917579a541bc7c5c6327.jpg",
     "board_id": "1110207814332816389",
@@ -2132,7 +2132,9 @@
     "description": "Gym Duffel Bag with Wet Pocket – a practical gym bag essential for everyday training.\n\nWerbung | Affiliate-Link\n\n#GymEssentials #GymBag #FitnessGear #WhatsInMyGymBag #GymAccessories",
     "layout": "product",
     "style": "cream",
-    "variant": 5
+    "variant": 5,
+    "posted_at": "2026-12-04",
+    "pin_id": "1110207745681913473"
   },
   {
     "slug": "026-under-armour-white-compression-shorts-v2",
