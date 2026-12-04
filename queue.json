@@ -2155,7 +2155,7 @@
   },
   {
     "slug": "082-black-wide-leg-joggers",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GZVZJS9G?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/92/63/f8/9263f8a849071ae2f901062531fa6229.jpg",
     "board_id": "1110207814332818565",
@@ -2166,7 +2166,9 @@
     "description": "Black Wide-Leg Joggers for women – comfortable for workouts, errands and lazy days. Combine with a fitted top and sneakers.\n\nWerbung | Affiliate-Link\n\n#AthleisureOutfit #WorkoutOutfit #ComfyOutfit #GymOutfitWomen #Activewear",
     "layout": "product",
     "style": "color",
-    "variant": 0
+    "variant": 0,
+    "posted_at": "2026-12-04",
+    "pin_id": "1110207745681926002"
   },
   {
     "slug": "027-weightlifting-shoes-v2",
