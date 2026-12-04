@@ -2087,7 +2087,7 @@
   },
   {
     "slug": "080-adidas-black-long-sleeve-shirt",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B08R6D8J4C?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/79/0e/11/790e11d975c2d2e1e361e7003ad82058.jpg",
     "board_id": "1110207814332820701",
@@ -2098,7 +2098,9 @@
     "description": "Adidas Black Long Sleeve Shirt for men – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "layout": "product",
     "style": "color",
-    "variant": 5
+    "variant": 5,
+    "posted_at": "2026-12-04",
+    "pin_id": "1110207745681903845"
   },
   {
     "slug": "025-black-wide-leg-yoga-pants-v2",
