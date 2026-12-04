@@ -2189,7 +2189,7 @@
   },
   {
     "slug": "083-white-oversized-t-shirts-3-pack",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07XZF8612?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/31/d9/20/31d9208b57626ab670e955dd473ee9fd.jpg",
     "board_id": "1110207814332820701",
@@ -2200,7 +2200,9 @@
     "description": "White Oversized T-Shirts 3-Pack for men – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "layout": "product",
     "style": "cream",
-    "variant": 0
+    "variant": 0,
+    "posted_at": "2026-12-04",
+    "pin_id": "1110207745681937854"
   },
   {
     "slug": "028-women-s-fitted-zip-up-gym-jacket-v2",
