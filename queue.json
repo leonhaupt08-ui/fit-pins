@@ -2053,7 +2053,7 @@
   },
   {
     "slug": "079-brown-wide-leg-pants",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0DLB5XB15?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/3f/47/93/3f4793a1a53da66c5c8a877a22947f35.jpg",
     "board_id": "1110207814332818565",
@@ -2064,7 +2064,9 @@
     "description": "Brown Wide-Leg Pants for women – comfortable for workouts, errands and lazy days. Combine with a fitted top and sneakers.\n\nWerbung | Affiliate-Link\n\n#AthleisureOutfit #WorkoutOutfit #ComfyOutfit #GymOutfitWomen #Activewear",
     "layout": "product",
     "style": "cream",
-    "variant": 2
+    "variant": 2,
+    "posted_at": "2026-12-04",
+    "pin_id": "1110207745681895545"
   },
   {
     "slug": "024-lacrosse-massage-ball-v2",
