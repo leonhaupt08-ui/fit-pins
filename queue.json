@@ -2257,7 +2257,7 @@
   },
   {
     "slug": "085-black-high-waisted-scrunch-leggings",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0CDFP7M3T?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/d0/54/db/d054db8a6a5431af83fbde4924bf0faf.jpg",
     "board_id": "1110207814332818580",
@@ -2268,7 +2268,9 @@
     "description": "Black High-Waisted Scrunch Leggings – easy to style with a sports bra, crop top or oversized tee for the gym, yoga and everyday athleisure.\n\nWerbung | Affiliate-Link\n\n#LeggingsOutfit #GymLeggings #WorkoutOutfit #Athleisure #GymOutfitWomen",
     "position": "center 30%",
     "style": "darkphoto",
-    "variant": 5
+    "variant": 5,
+    "posted_at": "2026-12-05",
+    "pin_id": "1110207745681985155"
   },
   {
     "slug": "030-black-nike-cap-v2",
