@@ -2223,7 +2223,7 @@
   },
   {
     "slug": "084-adidas-running-shoes",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0FSS4NRKZ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/fd/56/f8/fd56f8d3ce79ccfe4467ab782c15a0c8.jpg",
     "board_id": "1110207814332971379",
@@ -2234,7 +2234,9 @@
     "description": "adidas Running Shoes – a solid pick for training and running. Check the size chart before ordering.\n\nWerbung | Affiliate-Link\n\n#GymShoes #RunningShoes #TrainingShoes #FitnessGear #GymEssentials",
     "layout": "product",
     "style": "color",
-    "variant": 3
+    "variant": 3,
+    "posted_at": "2026-12-05",
+    "pin_id": "1110207745681976811"
   },
   {
     "slug": "029-men-s-gym-shorts-5-pack-v2",
