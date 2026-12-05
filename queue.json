@@ -2325,7 +2325,7 @@
   },
   {
     "slug": "087-booty-resistance-band",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B08RJ98P2N?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/60/38/02/603802c613928ae65080ff1702519f5c.jpg",
     "board_id": "1110207814332816389",
@@ -2336,7 +2336,9 @@
     "description": "Booty Resistance Band – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "minimal",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-12-05",
+    "pin_id": "1110207745682009215"
   },
   {
     "slug": "032-balennz-5-men-s-gym-shorts-v2",
