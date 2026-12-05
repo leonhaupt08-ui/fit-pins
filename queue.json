@@ -2291,7 +2291,7 @@
   },
   {
     "slug": "086-black-compression-shirt-for-men",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0BZ8X8664?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/7d/ef/a4/7defa41479d14ee0938a4e1b3200c455.jpg",
     "board_id": "1110207814332820701",
@@ -2302,7 +2302,9 @@
     "description": "Black Compression Shirt for Men – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "layout": "product",
     "style": "dark",
-    "variant": 2
+    "variant": 2,
+    "posted_at": "2026-12-05",
+    "pin_id": "1110207745681995436"
   },
   {
     "slug": "031-women-s-grey-lounge-set-v2",
