@@ -2359,7 +2359,7 @@
   },
   {
     "slug": "088-black-high-waisted-flared-leggings",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0G6YGJBWB?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/d3/4d/6f/d34d6fc4818bf77d7f805ccfce283b5f.jpg",
     "board_id": "1110207814332818580",
@@ -2370,7 +2370,9 @@
     "description": "Black High-Waisted Flared Leggings – easy to style with a sports bra, crop top or oversized tee for the gym, yoga and everyday athleisure.\n\nWerbung | Affiliate-Link\n\n#LeggingsOutfit #GymLeggings #WorkoutOutfit #Athleisure #GymOutfitWomen",
     "layout": "product",
     "style": "dark",
-    "variant": 5
+    "variant": 5,
+    "posted_at": "2026-12-05",
+    "pin_id": "1110207745682022558"
   },
   {
     "slug": "033-betteryou-magnesium-body-lotion-v2",
