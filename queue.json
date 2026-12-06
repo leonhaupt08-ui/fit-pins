@@ -2495,7 +2495,7 @@
   },
   {
     "slug": "092-men-s-grey-zip-up-hoodie",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GX55M8RQ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/20/ed/06/20ed06d4db5358e8a01b118f1b6fb967.jpg",
     "board_id": "1110207814332820701",
@@ -2506,7 +2506,9 @@
     "description": "Men's Grey Zip-Up Hoodie – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "position": "center 30%",
     "style": "color",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-12-06",
+    "pin_id": "1110207745682094077"
   },
   {
     "slug": "037-black-leggings-3-pack-v2",
