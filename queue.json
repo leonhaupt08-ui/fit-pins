@@ -2427,7 +2427,7 @@
   },
   {
     "slug": "090-vibrating-foam-roller",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0040EGNIU?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/02/cb/af/02cbaf61fa3183386f9cc05a2e8717d0.jpg",
     "board_id": "1110207814332816389",
@@ -2438,7 +2438,9 @@
     "description": "Vibrating Foam Roller – a simple tool for your rest day and post-workout routine.\n\nWerbung | Affiliate-Link\n\n#RestDay #Recovery #SelfCare #GymEssentials #MobilityWork",
     "layout": "product",
     "style": "dark",
-    "variant": 0
+    "variant": 0,
+    "posted_at": "2026-12-06",
+    "pin_id": "1110207745682072213"
   },
   {
     "slug": "035-men-s-oversized-vintage-gym-tees-v2",
