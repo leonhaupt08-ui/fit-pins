@@ -2461,7 +2461,7 @@
   },
   {
     "slug": "091-black-cropped-hoodie-joggers-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0FL6Y6SC2?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/3a/46/ff/3a46ff41af8683140dee1af036518913.jpg",
     "board_id": "1110207814332818565",
@@ -2472,7 +2472,9 @@
     "description": "Black Cropped Hoodie & Joggers Set for women – a matching workout set that looks put together in the gym and on the way there. Style it with white sneakers and a zip jacket.\n\nWerbung | Affiliate-Link\n\n#MatchingSet #GymOutfitWomen #WorkoutSet #Activewear #GymOutfit",
     "layout": "product",
     "style": "minimal",
-    "variant": 2
+    "variant": 2,
+    "posted_at": "2026-12-06",
+    "pin_id": "1110207745682081899"
   },
   {
     "slug": "036-salomon-men-s-trail-running-shoes-v2",
