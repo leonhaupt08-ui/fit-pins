@@ -2393,7 +2393,7 @@
   },
   {
     "slug": "089-black-slim-fit-t-shirt",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07QBCXC6B?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/e7/6d/a0/e76da043005b0e867357c09bdcce2324.jpg",
     "board_id": "1110207814332820701",
@@ -2404,7 +2404,9 @@
     "description": "Black Slim Fit T-Shirt for men – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "layout": "product",
     "style": "minimal",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-12-06",
+    "pin_id": "1110207745682063335"
   },
   {
     "slug": "034-sports-bra-3-pack-v2",
