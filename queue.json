@@ -2529,7 +2529,7 @@
   },
   {
     "slug": "093-speed-jump-rope",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B08CRVG7BB?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/23/ce/d6/23ced68536094290e03030daf4fa0194.jpg",
     "board_id": "1110207814332816389",
@@ -2540,7 +2540,9 @@
     "description": "Speed Jump Rope – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "color",
-    "variant": 2
+    "variant": 2,
+    "posted_at": "2026-12-06",
+    "pin_id": "1110207745682106912"
   },
   {
     "slug": "038-men-s-quick-dry-workout-shirt-v2",
