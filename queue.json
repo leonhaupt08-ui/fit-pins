@@ -2597,7 +2597,7 @@
   },
   {
     "slug": "095-men-s-charcoal-gym-tank-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GJD7118R?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/e2/67/83/e26783912a3c32cde14ba3d2c5d5dd85.jpg",
     "board_id": "1110207814332820701",
@@ -2608,7 +2608,9 @@
     "description": "Men's Charcoal Gym Tank Top – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "layout": "product",
     "style": "color",
-    "variant": 5
+    "variant": 5,
+    "posted_at": "2026-12-07",
+    "pin_id": "1110207745682152034"
   },
   {
     "slug": "040-black-high-waisted-leggings-with-pockets-v2",
