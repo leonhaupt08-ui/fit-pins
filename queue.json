@@ -2631,7 +2631,7 @@
   },
   {
     "slug": "096-ab-roller-wheel",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B081Z7BBMB?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/a1/2f/0a/a12f0a1796418b87ecd49d1b43f3cb5c.jpg",
     "board_id": "1110207814332816389",
@@ -2642,7 +2642,9 @@
     "description": "Ab Roller Wheel – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "cream",
-    "variant": 2
+    "variant": 2,
+    "posted_at": "2026-12-07",
+    "pin_id": "1110207745682161560"
   },
   {
     "slug": "041-men-s-2-in-1-training-shorts-v2",
