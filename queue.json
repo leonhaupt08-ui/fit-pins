@@ -2699,7 +2699,7 @@
   },
   {
     "slug": "098-men-s-black-ribbed-long-sleeve-polo",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0C8CW1ZRD?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/41/ae/dc/41aedc1de80e9a3dfe7e5f01133dbdd9.jpg",
     "board_id": "1110207814332820701",
@@ -2710,7 +2710,9 @@
     "description": "Men's Black Ribbed Long-Sleeve Polo – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "layout": "product",
     "style": "cream",
-    "variant": 5
+    "variant": 5,
+    "posted_at": "2026-12-07",
+    "pin_id": "1110207745682186186"
   },
   {
     "slug": "043-dark-red-wide-leg-sweatpants-v2",
