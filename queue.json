@@ -2563,7 +2563,7 @@
   },
   {
     "slug": "094-mauve-flared-leggings-sports-bra-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0FHJTQ7Q4?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/bf/ed/ed/bfededef1ca4d7a712a1097c2cab585f.jpg",
     "board_id": "1110207814332818565",
@@ -2574,7 +2574,9 @@
     "description": "Mauve Flared Leggings & Sports Bra Set for women – a matching workout set that looks put together in the gym and on the way there. Style it with white sneakers and a zip jacket.\n\nWerbung | Affiliate-Link\n\n#MatchingSet #GymOutfitWomen #WorkoutSet #Activewear #GymOutfit",
     "layout": "product",
     "style": "cream",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-12-07",
+    "pin_id": "1110207745682144093"
   },
   {
     "slug": "039-white-gym-backpack-with-shoe-compartment-v2",
