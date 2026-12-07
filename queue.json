@@ -2665,7 +2665,7 @@
   },
   {
     "slug": "097-black-strappy-workout-crop-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GSR5GPFS?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/a7/49/00/a74900ad0280923510eda592285e0614.jpg",
     "board_id": "1110207814332850044",
@@ -2676,7 +2676,9 @@
     "description": "Black Strappy Workout Crop Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #SportsBra #WorkoutOutfit #GymOutfitWomen #Activewear",
     "layout": "product",
     "style": "color",
-    "variant": 0
+    "variant": 0,
+    "posted_at": "2026-12-07",
+    "pin_id": "1110207745682174065"
   },
   {
     "slug": "042-wooden-gymnastic-rings-v2",
