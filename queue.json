@@ -2835,7 +2835,7 @@
   },
   {
     "slug": "102-weighted-vest",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0DM81X4V7?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/60/00/cf/6000cf3569eba7e5a0d5d6fd0f0e54dc.jpg",
     "board_id": "1110207814332816389",
@@ -2846,7 +2846,9 @@
     "description": "Weighted Vest – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "minimal",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-12-08",
+    "pin_id": "1110207745682252496"
   },
   {
     "slug": "047-men-s-white-gym-tank-top-v2",
