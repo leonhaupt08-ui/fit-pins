@@ -2801,7 +2801,7 @@
   },
   {
     "slug": "101-men-s-black-fitted-tank-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0CYQSP2M3?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/c9/f8/9a/c9f89abef058efcdd9a8ad01a55289e5.jpg",
     "board_id": "1110207814332820701",
@@ -2812,7 +2812,9 @@
     "description": "Men's Black Fitted Tank Top – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "layout": "product",
     "style": "color",
-    "variant": 6
+    "variant": 6,
+    "posted_at": "2026-12-08",
+    "pin_id": "1110207745682240793"
   },
   {
     "slug": "046-black-zip-up-workout-jacket-v2",
