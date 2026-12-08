@@ -2733,7 +2733,7 @@
   },
   {
     "slug": "099-adjustable-dumbbell-15-weight-settings",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0D1P694JJ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/73/0b/c8/730bc8f49b75d395c1da18d01bd0cac1.jpg",
     "board_id": "1110207814332816389",
@@ -2744,7 +2744,9 @@
     "description": "Adjustable Dumbbell (15 Weight Settings) – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "color",
-    "variant": 3
+    "variant": 3,
+    "posted_at": "2026-12-08",
+    "pin_id": "1110207745682223783"
   },
   {
     "slug": "044-black-oversized-gym-tee-v2",
