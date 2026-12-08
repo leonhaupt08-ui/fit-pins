@@ -2869,7 +2869,7 @@
   },
   {
     "slug": "103-grey-wrap-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GXDZK9J1?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/34/8d/b8/348db8c178f9702248d597a8ff3bfda9.jpg",
     "board_id": "1110207814332850044",
@@ -2877,10 +2877,12 @@
     "headline": "GREY WRAP<br>TOP",
     "subline": "Gym top for women",
     "title": "Grey Wrap Top | Women's Gym Top Outfit",
-    "description": "Grey Wrap Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #SportsBra #WorkoutOutfit #GymOutfitWomen #Activewear",
+    "description": "Grey Wrap Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #WrapTop #WorkoutOutfit #GymOutfitWomen #Activewear",
     "layout": "product",
     "style": "dark",
-    "variant": 2
+    "variant": 2,
+    "posted_at": "2026-12-08",
+    "pin_id": "1110207745682264312"
   },
   {
     "slug": "048-knee-sleeves-pair-v2",
