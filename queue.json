@@ -2767,7 +2767,7 @@
   },
   {
     "slug": "100-blue-three-piece-workout-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0D6YVC6PG?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/0d/ea/63/0dea63c6aac395a2fa07f7952d8b3d5a.jpg",
     "board_id": "1110207814332818565",
@@ -2778,7 +2778,9 @@
     "description": "Blue Three-Piece Workout Set for women – a matching workout set that looks put together in the gym and on the way there. Style it with white sneakers and a zip jacket.\n\nWerbung | Affiliate-Link\n\n#MatchingSet #GymOutfitWomen #WorkoutSet #Activewear #GymOutfit",
     "layout": "product",
     "style": "cream",
-    "variant": 0
+    "variant": 0,
+    "posted_at": "2026-12-08",
+    "pin_id": "1110207745682230600"
   },
   {
     "slug": "045-bone-conduction-headphones-v2",
