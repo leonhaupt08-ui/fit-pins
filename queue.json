@@ -3005,7 +3005,7 @@
   },
   {
     "slug": "107-jako-white-long-sleeve-base-layer",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B083T1VBP6?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/3b/0c/2f/3b0c2fa99ce7d4bb3012f05035571f4d.jpg",
     "board_id": "1110207814332820701",
@@ -3016,7 +3016,9 @@
     "description": "JAKO White Long Sleeve Base Layer for men – a sporty layer for cold gym days, running or a clean casual outfit with joggers and sneakers.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensStyle #Athleisure #MensActivewear #TrainingWear",
     "layout": "product",
     "style": "cream",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-12-09",
+    "pin_id": "1110207745682327755"
   },
   {
     "slug": "052-lavender-flared-leggings-crop-top-set-v2",
