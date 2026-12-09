@@ -2903,7 +2903,7 @@
   },
   {
     "slug": "104-men-s-black-gym-tank-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0DZHPM2KR?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/40/29/b6/4029b68f7a228b2b98a3c71268df2915.jpg",
     "board_id": "1110207814332820701",
@@ -2914,7 +2914,9 @@
     "description": "Men's Black Gym Tank Top – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "position": "center 30%",
     "style": "darkphoto",
-    "variant": 0
+    "variant": 0,
+    "posted_at": "2026-12-09",
+    "pin_id": "1110207745682299326"
   },
   {
     "slug": "049-black-sports-bra-v2",
