@@ -38,6 +38,22 @@ pattern of the account's best performers, without the owner having to do anythin
 reconnecting, do **not** keep trying. Post nothing, send a push notification in German saying that the
 Zapier trial/connection has ended and the owner should tell Claude, and end the run.
 
+## Since 09.12.2026 (owner request): 3 automatic pins per day + 2 manual pins
+
+Analytics showed that almost all reach comes from the owner's own pins made in the Pinterest app
+(plain photos, no text), while the designed text pins get very little. So:
+- Runs are at 9 / 15 / 21 Berlin time, **max 3 automatic pins per day**.
+- Non-collage queue entries have `"style": "plain"` (photo only, no text). Their images are made with
+  `python3 tools/render_plain.py` (renders all queued plain entries that have no image yet).
+  New product entries also get `"style": "plain"`. Christmas collages keep their design.
+- **9:00 run only:** additionally take the next 2 queued non-collage entries, set `"status": "manual"`,
+  `"manual_at": "<date>"`, and include them in the German report for the owner to post by hand in the
+  Pinterest app: image link `https://leonhaupt08-ui.github.io/fit-pins/pins/<slug>.jpg` (to save),
+  title, description, link (`product_url`) and board name. Board names: 1110207814332820701 Men's Outfits,
+  1110207814332818580 Leggings, 1110207814332818565 Women's Outfits, 1110207814332820674 Women's Shorts,
+  1110207814332850044 Women's Tops, 1110207814332971379 Men's Shoes, 1110207814332963572 Women's Shoes,
+  1110207814332816389 Equipment.
+
 ## Creating new entries
 
 Only for **new** products the owner sends (link + image). The steps below that read old pins are kept
