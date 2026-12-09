@@ -2971,7 +2971,7 @@
   },
   {
     "slug": "106-black-halter-crop-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0H6XT3MFW?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/14/0d/60/140d6042a60747ec7afcc8795be515cf.jpg",
     "board_id": "1110207814332850044",
@@ -2979,10 +2979,12 @@
     "headline": "BLACK HALTER<br>CROP TOP",
     "subline": "Gym top for women",
     "title": "Black Halter Crop Top | Women's Gym Top Outfit",
-    "description": "Black Halter Crop Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #SportsBra #WorkoutOutfit #GymOutfitWomen #Activewear",
+    "description": "Black Halter Crop Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #CropTop #WorkoutOutfit #GymOutfitWomen #Activewear",
     "layout": "product",
     "style": "color",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-12-09",
+    "pin_id": "1110207745682316645"
   },
   {
     "slug": "051-ankle-straps-for-cable-machine-v2",
