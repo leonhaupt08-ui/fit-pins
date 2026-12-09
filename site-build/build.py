@@ -6,7 +6,7 @@ import html, json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = '/fit-pins'
 SITE = 'https://leonhaupt08-ui.github.io' + BASE
-UPDATED = 'November 2026'
+UPDATED = 'December 2026'
 
 catalog = json.load(open(os.path.join(ROOT, 'data', 'catalog.json')))
 HIDE = {'B0872L92RV'}  # duplicate of another Under Armour compression short
@@ -80,7 +80,7 @@ def page(path, title, desc, body, current='', image=None):
 <div class="fcols">
 <div><a class="logo" href="{BASE}/"><b>FE</b>FIT ESSENTIALS</a><p>Gym outfits, activewear and fitness finds for women and men.</p></div>
 <div><h4>Shop</h4>{''.join(f'<a href="{BASE}/products/{g}/">{esc(n)}</a>' for g, n, _, _ in GROUPS)}</div>
-<div><h4>Guides</h4><a href="{BASE}/blog/">All guides</a><a href="{BASE}/blog/gift-ideas-for-him-gym/">Gifts for him</a><a href="{BASE}/blog/gift-ideas-for-her-gym/">Gifts for her</a><a href="{BASE}/blog/home-gym-essentials/">Home gym</a></div>
+<div><h4>Guides</h4><a href="{BASE}/blog/">All guides</a><a href="{BASE}/blog/gift-ideas-for-him-gym/">Gifts for him</a><a href="{BASE}/blog/gift-ideas-for-her-gym/">Gifts for her</a><a href="{BASE}/blog/secret-santa-gym-gifts/">Small gifts</a><a href="{BASE}/blog/cozy-christmas-gifts/">Cozy gifts</a><a href="{BASE}/blog/home-gym-essentials/">Home gym</a></div>
 <div><h4>Follow</h4><a href="https://www.pinterest.com/Lildesports/">Pinterest</a><a href="https://www.instagram.com/fit.finds.de">Instagram</a></div>
 </div>
 <p class="disc"><strong>Affiliate disclosure:</strong> Links marked with * are affiliate links. As an Amazon Associate I earn from qualifying purchases. The price stays the same for you.</p>
@@ -106,6 +106,9 @@ def pbox(asin, note):
 POSTS_META = [
     ('gift-ideas-for-him-gym', 'Christmas Gift Ideas for Him: 10 Gym Gifts Men Actually Use', 'Gym gift ideas for boyfriends, brothers and dads who train – clothes, shoes and home gym gear.'),
     ('gift-ideas-for-her-gym', 'Christmas Gift Ideas for Her: 10 Gym Gifts She Will Love', 'Gift ideas for gym girls – matching sets, leggings, bottles and recovery tools.'),
+    ('secret-santa-gym-gifts', 'Secret Santa & Stocking Fillers for Gym Lovers: 12 Small Gifts', 'Small gym gifts for Secret Santa, stockings and advent – shakers, straps, socks, caps and more.'),
+    ('cozy-christmas-gifts', 'Cozy Christmas Gifts: Sweatpants, Hoodies & Lounge Sets', 'Cozy gift ideas for him and her – baggy sweatpants, zip hoodies and matching lounge sets.'),
+    ('recovery-gifts', 'Recovery Gifts for Gym Lovers: Foam Rollers, Massage Balls & More', 'Gift ideas for rest days – foam rollers, massage balls, bath salt and a stretching set.'),
     ('all-black-gym-outfit-men', 'All Black Gym Outfit for Men: The Easiest Look in the Gym', 'How to build an all black gym outfit for men – compression shirt, shorts or baggy pants and black sneakers.'),
     ('home-gym-essentials', 'Home Gym Essentials: What You Really Need to Start', 'Build a small home gym step by step – dumbbells, a cable machine, bands and a mat.'),
     ('gym-gift-ideas', 'Gym Gift Ideas: 10 Presents Every Fitness Lover Will Use', 'Practical gift ideas for people who love the gym – from recovery tools to the perfect gym bag.'),
@@ -261,6 +264,55 @@ post('home-gym-essentials', 4,
       ('4. Mat and recovery', '', [
          ('B0FNX3X992', 'A thick mat for core work and stretching.'),
          ('B003BP5AGA', 'Foam roller for rest days.')])])
+
+post('secret-santa-gym-gifts', 3,
+     'Need a small present for Secret Santa, a stocking or the advent calendar? These little gifts get used in every workout.',
+     [('For the gym bag', '', [
+         ('B0DS94YFTC', 'Stainless steel shaker that does not keep the smell.'),
+         ('B084PVQGH1', 'The classic shaker with the whisk ball.'),
+         ('B0BWY43D8K', 'A set of headbands that keep hair and sweat out of the face.')]),
+      ('For lifters', '', [
+         ('B01F2OGJQM', 'Padded straps for heavy pulls and rows.'),
+         ('B0CKK4VG26', 'Knee sleeves for squat and leg days.'),
+         ('B08RJ98P2N', 'A fabric booty band for glute warm-ups.')]),
+      ('For cardio and home workouts', '', [
+         ('B08CRVG7BB', 'A speed jump rope for quick cardio anywhere.'),
+         ('B07WH7JH6W', 'A running belt for phone and keys.'),
+         ('B0127BIK1U', 'A massage ball that fits in every bag.')]),
+      ('Socks and caps – always useful', '', [
+         ('B084PRCCCV', 'Black crew socks in a 5-pack.'),
+         ('B0F5B9SC2D', 'Classic white adidas crew socks.'),
+         ('B09WCQT1LQ', 'A simple black Under Armour cap.')])])
+
+post('cozy-christmas-gifts', 3,
+     'Rest days, couch days, Christmas days: these cozy pieces are the gifts that get worn the most in winter.',
+     [('For her', '<p>A matching lounge set always looks like a real gift – neutral colors are the safest pick.</p>', [
+         ('B0DDQ11QGJ', 'Soft grey lounge set for rest days.'),
+         ('B0HG9YM6GG', 'Black two-piece lounge set.'),
+         ('B0FL6Y6SC2', 'Black cropped hoodie with matching joggers.'),
+         ('B0G1ZK4QH4', 'Dark red wide-leg sweatpants – a festive color.'),
+         ('B0GVKT9YHX', 'Pink baggy joggers for cozy days.')]),
+      ('For him', '<p>Baggy sweatpants and a zip hoodie – the outfit he will wear from the gym to the couch.</p>', [
+         ('B0HB8Y3GLY', 'Grey baggy sweatpants – pair with a white tee.'),
+         ('B0H3KL31X9', 'The same relaxed fit in black.'),
+         ('B0GPVM1CVP', 'Washed black sweatpants with a vintage look.'),
+         ('B0GX55M8RQ', 'A grey zip-up hoodie for the way to the gym.'),
+         ('B091YJ2TBJ', 'Lightweight hoodies for layering.')])])
+
+post('recovery-gifts', 3,
+     'Training is only half of it – rest days matter too. These gifts are for the evenings after leg day.',
+     [('Foam rollers', '', [
+         ('B003BP5AGA', 'The classic BLACKROLL for legs and back.'),
+         ('B0040EGNIU', 'A vibrating foam roller for rest days.'),
+         ('B0C49WWQ2J', 'A foam roller that comes with an exercise guide.')]),
+      ('Small and handy', '', [
+         ('B0127BIK1U', 'A massage ball for shoulders, glutes and feet.')]),
+      ('For a relaxing evening', '', [
+         ('B0065T41T6', 'Epsom salt for a warm bath.'),
+         ('B00U6CG5QU', 'Magnesium body lotion from BetterYou.')]),
+      ('Stretching at home', '', [
+         ('B0CF1VMW9X', 'A yoga and stretching set for home.'),
+         ('B0FNX3X992', 'A thick mat for stretching and core work.')])])
 
 # ---------- guides index ----------
 page('/blog/', 'Guides | Fit Essentials', 'Gym outfit ideas, buying guides and gift ideas from Fit Essentials.',
