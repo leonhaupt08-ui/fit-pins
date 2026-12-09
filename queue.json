@@ -3039,7 +3039,7 @@
   },
   {
     "slug": "108-resistance-bands-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0D1DV9NHZ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/11/19/5e/11195e89daf5ab719a0f5d75e674409e.jpg",
     "board_id": "1110207814332816389",
@@ -3050,7 +3050,9 @@
     "description": "Resistance Bands Set – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "color",
-    "variant": 7
+    "variant": 7,
+    "posted_at": "2026-12-09",
+    "pin_id": "1110207745682338340"
   },
   {
     "slug": "053-black-joggers-v2",
