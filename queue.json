@@ -2937,7 +2937,7 @@
   },
   {
     "slug": "105-yoga-mat",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0FNX3X992?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/49/89/08/4989084e9ad0130c4e403390f662e180.jpg",
     "board_id": "1110207814332816389",
@@ -2948,7 +2948,9 @@
     "description": "Yoga Mat – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
     "style": "cream",
-    "variant": 6
+    "variant": 6,
+    "posted_at": "2026-12-09",
+    "pin_id": "1110207745682307045"
   },
   {
     "slug": "050-under-armour-black-compression-shorts-v2",
