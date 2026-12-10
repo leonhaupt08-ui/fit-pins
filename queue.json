@@ -3284,7 +3284,7 @@
   },
   {
     "slug": "109-black-half-zip-workout-top",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0D97M2341?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/a4/c2/a7/a4c2a7e42267f8f6bceddb7239cdbd91.jpg",
     "board_id": "1110207814332850044",
@@ -3292,13 +3292,15 @@
     "headline": "BLACK<br>HALF-ZIP<br>WORKOUT TOP",
     "subline": "Gym top for women",
     "title": "Black Half-Zip Workout Top | Women's Gym Top Outfit",
-    "description": "Black Half-Zip Workout Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #SportsBra #WorkoutOutfit #GymOutfitWomen #Activewear",
+    "description": "Black Half-Zip Workout Top for women – pair it with high waisted leggings or shorts for a clean workout outfit that also works outside the gym.\n\nWerbung | Affiliate-Link\n\n#GymTop #HalfZip #WorkoutOutfit #GymOutfitWomen #Activewear",
     "position": "center 30%",
-    "style": "plain"
+    "style": "plain",
+    "posted_at": "2026-12-10",
+    "pin_id": "1110207745682371443"
   },
   {
     "slug": "110-men-s-black-muscle-tank-top",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0CD9V8HKZ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/7c/b5/34/7cb53498823590b286d2192b867c00c9.jpg",
     "board_id": "1110207814332820701",
@@ -3308,7 +3310,8 @@
     "title": "Men's Black Muscle Tank Top | Gym Outfit",
     "description": "Men's Black Muscle Tank Top – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "position": "center 30%",
-    "style": "plain"
+    "style": "plain",
+    "manual_at": "2026-12-10"
   },
   {
     "slug": "170-secret-santa-gym-gifts",
@@ -3336,7 +3339,7 @@
   },
   {
     "slug": "111-foldable-treadmill-for-home",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0H9WH5YZM?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/ac/be/26/acbe26ec632572bbf44db0b21263fbaa.jpg",
     "board_id": "1110207814332816389",
@@ -3346,7 +3349,8 @@
     "title": "Foldable Treadmill for Home | Home Gym Equipment",
     "description": "Foldable Treadmill for Home – useful equipment for home workouts and the gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #HomeWorkout #FitnessEquipment #WorkoutAtHome #GymEssentials",
     "layout": "product",
-    "style": "plain"
+    "style": "plain",
+    "manual_at": "2026-12-10"
   },
   {
     "slug": "171-christmas-gifts-gym-girls",
