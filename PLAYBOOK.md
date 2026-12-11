@@ -120,3 +120,9 @@ Pins must not all look the same. Before rendering new entries run `python3 tools
 - Never call `/v5/ad_accounts` (or other ads endpoints) through Zapier: on 11.12.2026 it returned an
   auth error and made the Pinterest connection stale (same as pin PATCH). Only use the analytics, pins
   and boards GET endpoints listed above.
+
+## Since 11.12.2026 (owner request): German pins
+The affiliate links go to amazon.de, so the buyers must be German speakers. All new product pins get a
+German `title` and `description` (keep "Werbung | Affiliate-Link", German hashtags, `"lang": "de"`).
+Post title/description exactly as in queue.json. The Christmas collages (169–180) keep English text
+because the text is in the image and the guides on the website are English.
