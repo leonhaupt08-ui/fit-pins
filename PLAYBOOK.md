@@ -116,3 +116,7 @@ Pins must not all look the same. Before rendering new entries run `python3 tools
 | Women's Gym & Running Shoes | 1110207814332963572 |
 | Gym Equipment, Recovery & Home Gym (equipment AND recovery products) | 1110207814332816389 |
 | ~~Muscle Recovery & Sleep Essentials~~ (do not use, empty, may be deleted) | 1110207814332963633 |
+
+- Never call `/v5/ad_accounts` (or other ads endpoints) through Zapier: on 11.12.2026 it returned an
+  auth error and made the Pinterest connection stale (same as pin PATCH). Only use the analytics, pins
+  and boards GET endpoints listed above.
