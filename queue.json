@@ -3487,7 +3487,7 @@
   },
   {
     "slug": "116-white-la-graphic-t-shirt",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GQWNF2H8?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/37/d4/eb/37d4eb674070c90ecb33131ac799ac3a.jpg",
     "board_id": "1110207814332820701",
@@ -3497,7 +3497,9 @@
     "title": "White LA Graphic T-Shirt | Men's Gym Outfit",
     "description": "White LA Graphic T-Shirt for men – a simple gym basic that goes with every pair of shorts or joggers. Keep it neutral: black, grey and white.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMen #MensActivewear #GymWear #MensFashion #WorkoutClothes",
     "position": "center 30%",
-    "style": "plain"
+    "style": "plain",
+    "posted_at": "2026-12-11",
+    "pin_id": "1110207745682460843"
   },
   {
     "slug": "174-cozy-gifts-for-her",
