@@ -3598,7 +3598,7 @@
   },
   {
     "slug": "176-recovery-gifts",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://leonhaupt08-ui.github.io/fit-pins/blog/recovery-gifts/",
     "layout": "collage",
     "images": [
@@ -3615,7 +3615,9 @@
     "title": "Recovery Gift Ideas | Foam Rollers & Massage Balls for Gym Lovers",
     "description": "Recovery gift ideas for gym lovers – foam rollers, a massage ball, bath salt and magnesium lotion for rest days.\n\nWerbung | Affiliate-Link\n\n#RecoveryGifts #FoamRoller #GymGifts #ChristmasGifts #SelfCareGifts",
     "style": "cream",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-12-12T21:08",
+    "pin_id": "1110207745682564668"
   },
   {
     "slug": "120-pink-stanley-tumbler",
