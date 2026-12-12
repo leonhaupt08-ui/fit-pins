@@ -3543,7 +3543,7 @@
   },
   {
     "slug": "175-stocking-fillers-gym",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://leonhaupt08-ui.github.io/fit-pins/blog/secret-santa-gym-gifts/",
     "layout": "collage",
     "images": [
@@ -3560,7 +3560,9 @@
     "title": "Stocking Fillers for Gym Lovers | Small Christmas Gifts",
     "description": "Stocking filler ideas for gym lovers – lifting straps, caps, crew socks and shakers. Small Christmas gifts that get used every week.\n\nWerbung | Affiliate-Link\n\n#StockingFillers #StockingStuffers #GymGifts #ChristmasGifts #GiftsForHim",
     "style": "color",
-    "variant": 1
+    "variant": 1,
+    "posted_at": "2026-12-12T15:08",
+    "pin_id": "1110207745682538950"
   },
   {
     "slug": "118-brown-flared-leggings",
