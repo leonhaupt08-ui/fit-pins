@@ -3526,7 +3526,7 @@
   },
   {
     "slug": "117-super-sparrow-insulated-water-bottle",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0B15JK464?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/f9/91/f6/f991f65cf26790329966149d38edb8ea.jpg",
     "board_id": "1110207814332816389",
@@ -3537,7 +3537,9 @@
     "description": "Super Sparrow Isolierte Trinkflasche – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-12T09:08",
+    "pin_id": "1110207745682521135"
   },
   {
     "slug": "175-stocking-fillers-gym",
@@ -3562,7 +3564,7 @@
   },
   {
     "slug": "118-brown-flared-leggings",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0G6YGYM4Z?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/9d/18/d1/9d18d167e86fceb96bf6d92c84d077e6.jpg",
     "board_id": "1110207814332818580",
@@ -3573,11 +3575,12 @@
     "description": "Braune Flared Leggings – passt zu Sport-BH, Crop Top oder Oversize-Shirt. Fürs Gym, Yoga und den Alltag.\n\nWerbung | Affiliate-Link\n\n#Leggings #GymOutfit #SportOutfit #Fitnessmode #Yoga",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-12"
   },
   {
     "slug": "119-under-armour-black-long-sleeve-top",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B08LNZ74C7?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/54/01/13/54011384041a37a9a663015c5b86e60c.jpg",
     "board_id": "1110207814332820701",
@@ -3588,7 +3591,8 @@
     "description": "Under Armour Schwarzes Langarmshirt für Herren – bequem beim Training und lässig danach mit Shirt und Sneakern.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMänner #Herrenmode #Sportbekleidung #Fitness #Training",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-12"
   },
   {
     "slug": "176-recovery-gifts",
