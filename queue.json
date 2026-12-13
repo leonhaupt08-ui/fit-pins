@@ -3621,7 +3621,7 @@
   },
   {
     "slug": "120-pink-stanley-tumbler",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0CNTWY3VM?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/f0/8b/9b/f08b9b0a73568f3dab7d84b6a537c4ad.jpg",
     "board_id": "1110207814332816389",
@@ -3632,7 +3632,9 @@
     "description": "Rosa Stanley Becher – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-13T09:09",
+    "pin_id": "1110207745682599536"
   },
   {
     "slug": "177-gifts-gym-boyfriend",
@@ -3657,7 +3659,7 @@
   },
   {
     "slug": "121-blue-flared-leggings-set",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0G6YFYG97?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/49/65/73/496573ccfab4a47d31a3ef2e93a17e05.jpg",
     "board_id": "1110207814332818580",
@@ -3668,11 +3670,12 @@
     "description": "Blaues Flared Leggings Set – passt zu Sport-BH, Crop Top oder Oversize-Shirt. Fürs Gym, Yoga und den Alltag.\n\nWerbung | Affiliate-Link\n\n#Leggings #GymOutfit #SportOutfit #Fitnessmode #Yoga",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-13"
   },
   {
     "slug": "122-men-s-black-sweatpants",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B09Y4FQZC6?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/5e/7c/f2/5e7cf200a3c380228bf45d918b7d3596.jpg",
     "board_id": "1110207814332820701",
@@ -3683,7 +3686,8 @@
     "description": "Schwarze Jogginghose für Herren – bequem beim Training und lässig danach mit Shirt und Sneakern.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMänner #Herrenmode #Sportbekleidung #Fitness #Training",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-13"
   },
   {
     "slug": "178-gifts-gym-bestie",
