@@ -3716,7 +3716,7 @@
   },
   {
     "slug": "123-super-sparrow-tritan-water-bottle",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07BJG2XKZ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/63/85/99/638599a612e52ef9bc86f711ae0e736c.jpg",
     "board_id": "1110207814332816389",
@@ -3727,7 +3727,9 @@
     "description": "Super Sparrow Tritan Trinkflasche – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-14T09:08",
+    "pin_id": "1110207745682677633"
   },
   {
     "slug": "179-gifts-for-runners",
@@ -3752,7 +3754,7 @@
   },
   {
     "slug": "124-black-high-waist-gym-leggings",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0F9FXN2PF?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/40/eb/28/40eb282bcef413e11a695e40983ed9f5.jpg",
     "board_id": "1110207814332818580",
@@ -3763,11 +3765,12 @@
     "description": "Schwarze High Waist Leggings – passt zu Sport-BH, Crop Top oder Oversize-Shirt. Fürs Gym, Yoga und den Alltag.\n\nWerbung | Affiliate-Link\n\n#Leggings #GymOutfit #SportOutfit #Fitnessmode #Yoga",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-14"
   },
   {
     "slug": "125-under-armour-black-joggers",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0BGVRWCLM?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/2d/7b/ab/2d7bab3fa552e9f877b1460150dd7f8e.jpg",
     "board_id": "1110207814332820701",
@@ -3778,7 +3781,8 @@
     "description": "Under Armour Schwarze Jogger für Herren – bequem beim Training und lässig danach mit Shirt und Sneakern.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMänner #Herrenmode #Sportbekleidung #Fitness #Training",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-14"
   },
   {
     "slug": "180-gym-lover-gifts",
