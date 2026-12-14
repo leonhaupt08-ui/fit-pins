@@ -3788,7 +3788,7 @@
   },
   {
     "slug": "180-gym-lover-gifts",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://leonhaupt08-ui.github.io/fit-pins/blog/gym-gift-ideas/",
     "layout": "collage",
     "images": [
@@ -3805,7 +3805,9 @@
     "title": "Gym Gift Ideas | 10 Christmas Presents for Fitness Lovers",
     "description": "Gym gift ideas – 10 Christmas presents for fitness lovers: gym bag, knee sleeves, tumbler, headphones and recovery tools.\n\nWerbung | Affiliate-Link\n\n#GymGifts #FitnessGifts #ChristmasGiftIdeas #GiftIdeas #GymLover",
     "style": "dark",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-12-14T21:08",
+    "pin_id": "1110207745682716301"
   },
   {
     "slug": "126-720-dgree-water-bottle",
