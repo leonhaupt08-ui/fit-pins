@@ -3733,7 +3733,7 @@
   },
   {
     "slug": "179-gifts-for-runners",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://leonhaupt08-ui.github.io/fit-pins/blog/gym-gift-ideas/",
     "layout": "collage",
     "images": [
@@ -3750,7 +3750,9 @@
     "title": "Gift Ideas for Runners | Christmas Gifts for Running Lovers",
     "description": "Gift ideas for runners – running shoes, open-ear headphones, a running belt and a phone armband. Christmas gifts for people who run.\n\nWerbung | Affiliate-Link\n\n#GiftsForRunners #RunningGear #ChristmasGifts #RunnerGifts #FitnessGifts",
     "style": "cream",
-    "variant": 4
+    "variant": 4,
+    "posted_at": "2026-12-14T15:08",
+    "pin_id": "1110207745682693617"
   },
   {
     "slug": "124-black-high-waist-gym-leggings",
