@@ -3860,7 +3860,7 @@
   },
   {
     "slug": "129-stainless-steel-shaker-bottle",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GX22QN4V?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/79/e6/8c/79e68c3709f87b356739d2c3b0a6991e.jpg",
     "board_id": "1110207814332816389",
@@ -3871,7 +3871,9 @@
     "description": "Edelstahl Shaker – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-15T15:08",
+    "pin_id": "1110207745682765521"
   },
   {
     "slug": "130-black-flowy-running-shorts",
