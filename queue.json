@@ -3877,7 +3877,7 @@
   },
   {
     "slug": "130-black-flowy-running-shorts",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GJD9GF71?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/2a/06/4a/2a064a8e7503b9ad14b26691f2b1b1be.jpg",
     "board_id": "1110207814332820674",
@@ -3888,7 +3888,9 @@
     "description": "Schwarze lockere Laufshorts – bequem fürs Training, Laufen und entspannte Tage. Dazu ein enges Top und Sneaker.\n\nWerbung | Affiliate-Link\n\n#SportShorts #GymOutfit #Sommeroutfit #Fitnessmode #Laufen",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-15T21:08",
+    "pin_id": "1110207745682788880"
   },
   {
     "slug": "131-men-s-two-piece-summer-set",
