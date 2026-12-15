@@ -3811,7 +3811,7 @@
   },
   {
     "slug": "126-720-dgree-water-bottle",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07ZKLYVHQ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/a2/0d/fb/a20dfbeea4e42d3e17eac627a67b4a1e.jpg",
     "board_id": "1110207814332816389",
@@ -3822,11 +3822,13 @@
     "description": "720°DGREE Trinkflasche – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-15T09:08",
+    "pin_id": "1110207745682749963"
   },
   {
     "slug": "127-black-flowy-summer-shorts",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0DL8K4YTY?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/9b/f2/e9/9bf2e97032343998059a3ac2b8910617.jpg",
     "board_id": "1110207814332820674",
@@ -3837,11 +3839,12 @@
     "description": "Schwarze lockere Sommer-Shorts – bequem fürs Training, Laufen und entspannte Tage. Dazu ein enges Top und Sneaker.\n\nWerbung | Affiliate-Link\n\n#SportShorts #GymOutfit #Sommeroutfit #Fitnessmode #Laufen",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-15"
   },
   {
     "slug": "128-under-armour-white-quarter-zip-top",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B07J316KFQ?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/67/6b/9d/676b9d920cdcc0c1364c27fd693950c5.jpg",
     "board_id": "1110207814332820701",
@@ -3852,7 +3855,8 @@
     "description": "Under Armour Weißes Half-Zip Shirt für Herren – bequem beim Training und lässig danach mit Shirt und Sneakern.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMänner #Herrenmode #Sportbekleidung #Fitness #Training",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-15"
   },
   {
     "slug": "129-stainless-steel-shaker-bottle",
