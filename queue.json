@@ -3960,7 +3960,7 @@
   },
   {
     "slug": "135-grey-two-piece-workout-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0DQV192ZH?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/1b/d3/aa/1bd3aab897fffed2ea175bd3b04b6cf5.jpg",
     "board_id": "1110207814332818565",
@@ -3971,7 +3971,9 @@
     "description": "Graues Zweiteiler Sport-Set – passendes Zweiteiler-Outfit, sieht im Gym und auf dem Weg dorthin gut aus. Dazu weiße Sneaker und eine Zip-Jacke.\n\nWerbung | Affiliate-Link\n\n#SportSet #GymOutfit #Fitnessmode #Sportbekleidung #Damenmode",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-16T21:03",
+    "pin_id": "1110207745682863118"
   },
   {
     "slug": "136-under-armour-grey-cap",
