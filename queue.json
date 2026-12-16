@@ -3894,7 +3894,7 @@
   },
   {
     "slug": "131-men-s-two-piece-summer-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0D46H5NCF?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/1d/e3/b2/1de3b295151b219720cdaec3d00dbba9.jpg",
     "board_id": "1110207814332820701",
@@ -3905,11 +3905,13 @@
     "description": "Zweiteiliges Sommer-Set für Herren – bequem beim Training und lässig danach mit Shirt und Sneakern.\n\nWerbung | Affiliate-Link\n\n#GymOutfitMänner #Herrenmode #Sportbekleidung #Fitness #Training",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-16T09:03",
+    "pin_id": "1110207745682822555"
   },
   {
     "slug": "132-black-crew-socks-5-pack",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B084PRCCCV?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/72/e2/0e/72e20e7483e5d436088075e711d036b1.jpg",
     "board_id": "1110207814332816389",
@@ -3920,11 +3922,12 @@
     "description": "Schwarze Sportsocken 5er-Pack – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-16"
   },
   {
     "slug": "133-grey-two-piece-flare-set",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0FQBXWB82?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/ea/fc/67/eafc67248f8c52fefbd2f9274e24ff08.jpg",
     "board_id": "1110207814332818565",
@@ -3935,7 +3938,8 @@
     "description": "Graues Flared Zweiteiler-Set – passendes Zweiteiler-Outfit, sieht im Gym und auf dem Weg dorthin gut aus. Dazu weiße Sneaker und eine Zip-Jacke.\n\nWerbung | Affiliate-Link\n\n#SportSet #GymOutfit #Fitnessmode #Sportbekleidung #Damenmode",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-16"
   },
   {
     "slug": "134-under-armour-black-cap",
