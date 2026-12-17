@@ -3977,7 +3977,7 @@
   },
   {
     "slug": "136-under-armour-grey-cap",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B09JJQ4TP3?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/40/7f/b8/407fb80bcafeb1bd8184238f73a62486.jpg",
     "board_id": "1110207814332816389",
@@ -3988,11 +3988,13 @@
     "description": "Under Armour Graues Cap – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-17T09:03",
+    "pin_id": "1110207745682897956"
   },
   {
     "slug": "137-black-two-piece-lounge-set",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0HG9YM6GG?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/8d/8a/3a/8d8a3a9c2b6611833dd5483a105eb270.jpg",
     "board_id": "1110207814332818565",
@@ -4003,11 +4005,12 @@
     "description": "Schwarzes Zweiteiler Lounge-Set – passendes Zweiteiler-Outfit, sieht im Gym und auf dem Weg dorthin gut aus. Dazu weiße Sneaker und eine Zip-Jacke.\n\nWerbung | Affiliate-Link\n\n#SportSet #GymOutfit #Fitnessmode #Sportbekleidung #Damenmode",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-17"
   },
   {
     "slug": "138-nike-white-crew-socks",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B07GBJWCY9?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/bb/23/8e/bb238ed7623398bfedea49a2cfa6bc8c.jpg",
     "board_id": "1110207814332816389",
@@ -4018,7 +4021,8 @@
     "description": "Nike Weiße Sportsocken – praktisch für jedes Training und die Gym-Tasche.\n\nWerbung | Affiliate-Link\n\n#GymTasche #FitnessZubehör #Fitnessstudio #GymEssentials #Sport",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-17"
   },
   {
     "slug": "139-black-running-shorts-for-women",
