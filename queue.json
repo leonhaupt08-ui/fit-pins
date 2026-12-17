@@ -4026,7 +4026,7 @@
   },
   {
     "slug": "139-black-running-shorts-for-women",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B09BPZMFT7?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/d5/07/35/d507351d037274bcab86310bdb91882b.jpg",
     "board_id": "1110207814332820674",
@@ -4037,7 +4037,9 @@
     "description": "Schwarze Laufshorts Damen – bequem fürs Training, Laufen und entspannte Tage. Dazu ein enges Top und Sneaker.\n\nWerbung | Affiliate-Link\n\n#SportShorts #GymOutfit #Sommeroutfit #Fitnessmode #Laufen",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-17T15:03",
+    "pin_id": "1110207745682914234"
   },
   {
     "slug": "140-adjustable-weight-bench",
