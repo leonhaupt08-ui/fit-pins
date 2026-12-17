@@ -4043,7 +4043,7 @@
   },
   {
     "slug": "140-adjustable-weight-bench",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0FHKL9D5Q?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/c9/5c/42/c95c422bca6bdfb9e267e47505a6eb03.jpg",
     "board_id": "1110207814332816389",
@@ -4054,7 +4054,9 @@
     "description": "Verstellbare Hantelbank – fürs Training zuhause und im Gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #TrainingZuhause #Fitnessgeräte #Krafttraining #Fitness",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-17T21:03",
+    "pin_id": "1110207745682938403"
   },
   {
     "slug": "141-women-s-flared-leggings",
