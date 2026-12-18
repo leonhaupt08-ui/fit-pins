@@ -4109,7 +4109,7 @@
   },
   {
     "slug": "144-push-up-bars",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B07B4VHT14?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/6c/69/10/6c6910230c49268b5966898f7e012fd6.jpg",
     "board_id": "1110207814332816389",
@@ -4120,7 +4120,9 @@
     "description": "Liegestützgriffe – fürs Training zuhause und im Gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #TrainingZuhause #Fitnessgeräte #Krafttraining #Fitness",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-18T15:03",
+    "pin_id": "1110207745682991006"
   },
   {
     "slug": "145-odizli-women-s-sport-set",
