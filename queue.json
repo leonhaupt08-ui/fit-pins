@@ -4060,7 +4060,7 @@
   },
   {
     "slug": "141-women-s-flared-leggings",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0FL7H42JL?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/07/aa/88/07aa886d8fab9cb9fa9984084b662065.jpg",
     "board_id": "1110207814332818580",
@@ -4071,11 +4071,13 @@
     "description": "Damen Flared Leggings – passt zu Sport-BH, Crop Top oder Oversize-Shirt. Fürs Gym, Yoga und den Alltag.\n\nWerbung | Affiliate-Link\n\n#Leggings #GymOutfit #SportOutfit #Fitnessmode #Yoga",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-18T09:03",
+    "pin_id": "1110207745682973557"
   },
   {
     "slug": "142-adjustable-dumbbell-barbell-set",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B07C8GL8TC?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/c5/16/0d/c5160d6ebf56c44c8a5fb50b29054fb2.jpg",
     "board_id": "1110207814332816389",
@@ -4086,11 +4088,12 @@
     "description": "Verstellbares Hantel-Set – fürs Training zuhause und im Gym.\n\nWerbung | Affiliate-Link\n\n#HomeGym #TrainingZuhause #Fitnessgeräte #Krafttraining #Fitness",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-18"
   },
   {
     "slug": "143-compression-gym-set",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0G2XMWT6X?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/52/96/4a/52964a03191eaec7062ecb0fd301dc9e.jpg",
     "board_id": "1110207814332818565",
@@ -4101,7 +4104,8 @@
     "description": "Kompressions Sport-Set – passendes Zweiteiler-Outfit, sieht im Gym und auf dem Weg dorthin gut aus. Dazu weiße Sneaker und eine Zip-Jacke.\n\nWerbung | Affiliate-Link\n\n#SportSet #GymOutfit #Fitnessmode #Sportbekleidung #Damenmode",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-18"
   },
   {
     "slug": "144-push-up-bars",
