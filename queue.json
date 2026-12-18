@@ -4126,7 +4126,7 @@
   },
   {
     "slug": "145-odizli-women-s-sport-set",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0GR3QQF1B?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/94/ef/a5/94efa567c46a127cf53c9cb729495fd0.jpg",
     "board_id": "1110207814332818565",
@@ -4137,7 +4137,9 @@
     "description": "Odizli Damen Sport-Set – passendes Zweiteiler-Outfit, sieht im Gym und auf dem Weg dorthin gut aus. Dazu weiße Sneaker und eine Zip-Jacke.\n\nWerbung | Affiliate-Link\n\n#SportSet #GymOutfit #Fitnessmode #Sportbekleidung #Damenmode",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-18T21:03",
+    "pin_id": "1110207745683016040"
   },
   {
     "slug": "146-foam-roller-with-exercise-guide",
