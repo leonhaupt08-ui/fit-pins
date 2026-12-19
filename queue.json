@@ -4143,7 +4143,7 @@
   },
   {
     "slug": "146-foam-roller-with-exercise-guide",
-    "status": "queued",
+    "status": "posted",
     "product_url": "https://www.amazon.de/dp/B0C49WWQ2J?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/c1/da/8c/c1da8c8bd7858fb6d067e69141d3f1bd.jpg",
     "board_id": "1110207814332816389",
@@ -4154,11 +4154,13 @@
     "description": "Faszienrolle mit Übungsanleitung – für Ruhetage und nach dem Training.\n\nWerbung | Affiliate-Link\n\n#Faszienrolle #Regeneration #Mobility #Fitness #Ruhetag",
     "layout": "product",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "posted_at": "2026-12-19T09:03",
+    "pin_id": "1110207745683053752"
   },
   {
     "slug": "147-women-s-long-sleeve-crop-top",
-    "status": "queued",
+    "status": "manual",
     "product_url": "https://www.amazon.de/dp/B0B4G3TQRG?tag=lilmedia-21",
     "source_image": "https://i.pinimg.com/1200x/4c/91/a2/4c91a2fdf1246cb2c59c088f2814e2de.jpg",
     "board_id": "1110207814332850044",
@@ -4169,6 +4171,7 @@
     "description": "Damen Langarm Crop Top – mit High Waist Leggings oder Shorts ein cleanes Sport-Outfit, auch für draußen.\n\nWerbung | Affiliate-Link\n\n#CropTop #GymOutfit #SportOutfit #Fitnessmode #Damenmode",
     "position": "center 30%",
     "style": "plain",
-    "lang": "de"
+    "lang": "de",
+    "manual_at": "2026-12-19"
   }
 ]
