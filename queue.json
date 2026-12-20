@@ -4176,7 +4176,7 @@
   },
   {
     "slug": "181-women-3-piece-workout-set",
-    "status": "queued",
+    "status": "posted",
     "layout": "product",
     "board_id": "1110207814332818565",
     "product_url": "https://www.amazon.de/dp/B0D5M7HHNY?tag=lilmedia-21",
@@ -4184,7 +4184,9 @@
     "title": "Damen 3-teiliges Sportset | Gym Outfit für Frauen",
     "description": "Damen 3-teiliges Sportset mit Sport-BH, Leggings und Top – ein komplettes Gym Outfit, einfach kombinierbar.\n\nWerbung | Affiliate-Link\n\n#GymOutfit #Sportset #Fitnessmode #Damenmode #TrainingsOutfit",
     "lang": "de",
-    "style": "plain"
+    "style": "plain",
+    "posted_at": "2026-12-20T21:03",
+    "pin_id": "1110207745683180215"
   },
   {
     "slug": "182-men-hummel-sport-set",
