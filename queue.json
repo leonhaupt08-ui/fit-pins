@@ -4230,7 +4230,7 @@
   },
   {
     "slug": "185-women-wide-leg-joggers",
-    "status": "queued",
+    "status": "posted",
     "layout": "product",
     "board_id": "1110207814332818565",
     "product_url": "https://www.amazon.de/dp/B0DZ2QM27X?tag=lilmedia-21",
@@ -4238,7 +4238,9 @@
     "title": "Damen Wide Leg Jogginghose | Bequemes Sport Outfit",
     "description": "Weite Damen Jogginghose – bequem für Gym, Ruhetag und Alltag, dazu ein Crop Top oder Hoodie.\n\nWerbung | Affiliate-Link\n\n#Jogginghose #WideLeg #Damenmode #Loungewear #SportOutfit",
     "lang": "de",
-    "style": "plain"
+    "style": "plain",
+    "posted_at": "2026-12-21T15:03",
+    "pin_id": "1110207745683231635"
   },
   {
     "slug": "186-men-compression-shirts-set",
