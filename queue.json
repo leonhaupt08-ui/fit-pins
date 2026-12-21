@@ -4244,7 +4244,7 @@
   },
   {
     "slug": "186-men-compression-shirts-set",
-    "status": "queued",
+    "status": "posted",
     "layout": "product",
     "board_id": "1110207814332820701",
     "product_url": "https://www.amazon.de/dp/B0D8PVH6H8?tag=lilmedia-21",
@@ -4252,7 +4252,9 @@
     "title": "Herren Kompressionsshirts im Set | Gym Outfit Männer",
     "description": "Herren Kompressionsshirts im Set – eng anliegend fürs Training, auch als Base Layer im Winter.\n\nWerbung | Affiliate-Link\n\n#Kompressionsshirt #Herrenmode #GymOutfit #Fitness #Krafttraining",
     "lang": "de",
-    "style": "plain"
+    "style": "plain",
+    "posted_at": "2026-12-21T21:03",
+    "pin_id": "1110207745683255698"
   },
   {
     "slug": "187-adjustable-dumbbells-1-5kg",
