@@ -4258,7 +4258,7 @@
   },
   {
     "slug": "187-adjustable-dumbbells-1-5kg",
-    "status": "queued",
+    "status": "posted",
     "layout": "product",
     "board_id": "1110207814332816389",
     "product_url": "https://www.amazon.de/dp/B0F541N2KD?tag=lilmedia-21",
@@ -4266,11 +4266,13 @@
     "title": "Verstellbare Kurzhanteln 1–5 kg | Home Gym",
     "description": "Verstellbares Kurzhantel-Set 1–5 kg – platzsparend fürs Training zuhause.\n\nWerbung | Affiliate-Link\n\n#Kurzhanteln #HomeGym #Krafttraining #Fitness #TrainingZuhause",
     "lang": "de",
-    "style": "plain"
+    "style": "plain",
+    "posted_at": "2026-12-22T09:03",
+    "pin_id": "1110207745683291891"
   },
   {
     "slug": "188-men-ua-compression-shorts",
-    "status": "queued",
+    "status": "manual",
     "layout": "product",
     "board_id": "1110207814332820701",
     "product_url": "https://www.amazon.de/dp/B0872L92RV?tag=lilmedia-21",
@@ -4278,11 +4280,12 @@
     "title": "Under Armour Kompressionsshorts Weiß | Herren Gym",
     "description": "Weiße Kompressionsshorts für Herren – unter Sporthosen oder Shorts beim Training und Laufen.\n\nWerbung | Affiliate-Link\n\n#Kompressionsshorts #Herrenmode #UnderArmour #GymOutfit #Laufen",
     "lang": "de",
-    "style": "plain"
+    "style": "plain",
+    "manual_at": "2026-12-22"
   },
   {
     "slug": "189-men-black-boxer-briefs",
-    "status": "queued",
+    "status": "manual",
     "layout": "product",
     "board_id": "1110207814332820701",
     "product_url": "https://www.amazon.de/dp/B08CXJVPCG?tag=lilmedia-21",
@@ -4290,6 +4293,7 @@
     "title": "Schwarze Herren Boxershorts 6er-Pack | Basics",
     "description": "Schwarze Herren Boxershorts im 6er-Pack – bequeme Basics für Alltag und Training.\n\nWerbung | Affiliate-Link\n\n#Boxershorts #Herrenmode #Basics #Männermode #Unterwäsche",
     "lang": "de",
-    "style": "plain"
+    "style": "plain",
+    "manual_at": "2026-12-22"
   }
 ]
