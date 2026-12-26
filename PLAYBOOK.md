@@ -56,12 +56,17 @@ Analytics showed that almost all reach comes from the owner's own pins made in t
 
 ## Since 26.12.2026 (owner request): own product – 12-Wochen Gym-Plan (Payhip)
 
-The owner sells an own digital product: https://payhip.com/b/EeGZQ (12-Wochen Gym-Plan PDF).
+The owner sells own digital products on Payhip (no affiliate label needed).
 - Queue entries with `"layout": "own-product"` promote it. Their images are already made
   (`pins/190-…` to `pins/195-…`); do **not** re-render them with render_plain.py.
+- Since 26.12 there are two own products: Gym-Plan https://payhip.com/b/EeGZQ and
+  Abnehm-Essensplan https://payhip.com/b/o3gbG. Pins `190-…` to `209-…` promote them (images already made).
 - `"not_before": "YYYY-MM-DD"`: skip the entry (for posting **and** for the 9:00 manual handoff) until
-  that Berlin date. This spaces own-product pins to max 1 per day; the 14-day rule applies only to
-  Amazon products, not to these (each has a different design and hook).
+  that Berlin date. This spaces own-product pins to max 1 per product per day (so max 2 own-product
+  pins per day, still max 3 automatic pins per day in total). The 14-day rule applies only to Amazon
+  products, not to these (each pin has a different design and hook).
+- Pick order: among entries whose `not_before` has been reached, post the one with the earliest
+  `not_before` first, but never a second pin for the same `product_url` on the same day.
 - Own-product pins need no "Werbung | Affiliate-Link" line.
 - When all own-product pins are posted and nothing else is queued, say so in the German report.
 
