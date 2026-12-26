@@ -61,7 +61,7 @@ The owner sells own digital products on Payhip (no affiliate label needed).
 - Queue entries with `"layout": "own-product"` promote it. Their images are already made
   (`pins/190-…` to `pins/195-…`); do **not** re-render them with render_plain.py.
 - Since 26.12 there are two own products: Gym-Plan https://payhip.com/b/EeGZQ and
-  Abnehm-Essensplan https://payhip.com/b/o3gbG. Pins `190-…` to `209-…` promote them (images already made).
+  Abnehm-Essensplan https://payhip.com/b/o3gbG. Pins `190-…` to `215-…` promote them (images already made).
 - `"not_before": "YYYY-MM-DD"`: skip the entry (for posting **and** for the 9:00 manual handoff) until
   that Berlin date. This spaces own-product pins to max 1 per product per day (so max 2 own-product
   pins per day, still max 3 automatic pins per day in total). The 14-day rule applies only to Amazon
