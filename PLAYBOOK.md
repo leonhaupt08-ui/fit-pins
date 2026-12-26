@@ -54,6 +54,17 @@ Analytics showed that almost all reach comes from the owner's own pins made in t
   1110207814332850044 Women's Tops, 1110207814332971379 Men's Shoes, 1110207814332963572 Women's Shoes,
   1110207814332816389 Equipment.
 
+## Since 26.12.2026 (owner request): own product – 12-Wochen Gym-Plan (Payhip)
+
+The owner sells an own digital product: https://payhip.com/b/EeGZQ (12-Wochen Gym-Plan PDF).
+- Queue entries with `"layout": "own-product"` promote it. Their images are already made
+  (`pins/190-…` to `pins/195-…`); do **not** re-render them with render_plain.py.
+- `"not_before": "YYYY-MM-DD"`: skip the entry (for posting **and** for the 9:00 manual handoff) until
+  that Berlin date. This spaces own-product pins to max 1 per day; the 14-day rule applies only to
+  Amazon products, not to these (each has a different design and hook).
+- Own-product pins need no "Werbung | Affiliate-Link" line.
+- When all own-product pins are posted and nothing else is queued, say so in the German report.
+
 ## Creating new entries
 
 Only for **new** products the owner sends (link + image). The steps below that read old pins are kept
