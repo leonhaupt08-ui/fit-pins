@@ -52,7 +52,8 @@ Analytics showed that almost all reach comes from the owner's own pins made in t
   title, description, link (`product_url`) and board name. Board names: 1110207814332820701 Men's Outfits,
   1110207814332818580 Leggings, 1110207814332818565 Women's Outfits, 1110207814332820674 Women's Shorts,
   1110207814332850044 Women's Tops, 1110207814332971379 Men's Shoes, 1110207814332963572 Women's Shoes,
-  1110207814332816389 Equipment, 1110207814333075869 Abnehmen Rezepte, 1110207814333075870 Trainingsplan für Anfänger
+  1110207814332816389 Equipment, 1110207814333075869 Abnehmen Rezepte, 1110207814333075870
+- Home Workout ohne Geräte: 1110207814333075937 (own product Home-Workout, payhip.com/b/9DUPk) Trainingsplan für Anfänger
   (the last two created 26.12 on owner request for the own products).
 
 ## Since 26.12.2026 (owner request): own product – 12-Wochen Gym-Plan (Payhip)
