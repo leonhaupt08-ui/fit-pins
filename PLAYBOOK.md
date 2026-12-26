@@ -69,6 +69,10 @@ The owner sells own digital products on Payhip (no affiliate label needed).
 - Pick order: among entries whose `not_before` has been reached, post the one with the earliest
   `not_before` first, but never a second pin for the same `product_url` on the same day.
 - Own-product pins need no "Werbung | Affiliate-Link" line.
+- Owner decision 26.12: Claude posts **all** own-product pins automatically. Never mark `own-product`
+  entries as "manual" (the 9:00 manual handoff only applies to Amazon product entries; if there are none,
+  skip the handoff and say so briefly). Claude decides what and when to post within these rules and tells
+  the owner in the report when something should change (e.g. a pin type performs badly).
 - When all own-product pins are posted and nothing else is queued, say so in the German report.
 
 ## Creating new entries
