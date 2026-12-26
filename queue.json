@@ -4683,5 +4683,41 @@
     "lang": "de",
     "style": "designed",
     "not_before": "2027-01-01"
+  },
+  {
+    "slug": "222-komplett-paket-training-ernaehrung",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814333075870",
+    "product_url": "https://payhip.com/b/pMsfG",
+    "title": "Komplett-Paket: 12-Wochen Gym-Plan + 4-Wochen Abnehm-Essensplan",
+    "description": "Training + Ernährung in einem Paket: 12-Wochen Gym-Plan für Anfänger und 4-Wochen Abnehm-Essensplan mit 22 Rezepten und Einkaufslisten. Beide PDFs sofort zum Download – 12,99 € statt 16,98 €. #trainingsplan #essensplan #abnehmen #gymanfänger #fitwerden #neujahrsvorsatz",
+    "lang": "de",
+    "style": "designed",
+    "not_before": "2027-01-02"
+  },
+  {
+    "slug": "223-paket-neustart-abnehmen-fit",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814333075869",
+    "product_url": "https://payhip.com/b/pMsfG",
+    "title": "Neustart: Abnehmen & fit werden mit Plan – Gym-Plan + Essensplan",
+    "description": "Dein Plan für das neue Jahr: 12-Wochen Gym-Plan + 4-Wochen Essensplan mit 22 Rezepten und Einkaufslisten. Für Anfänger, Frauen und Männer. Als Paket nur 12,99 €. #trainingsplan #essensplan #abnehmen #gymanfänger #fitwerden #neujahrsvorsatz",
+    "lang": "de",
+    "style": "designed",
+    "not_before": "2027-01-04"
+  },
+  {
+    "slug": "224-paket-training-ohne-ernaehrung",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814333075870",
+    "product_url": "https://payhip.com/b/pMsfG",
+    "title": "Training ohne Ernährung bringt nur die Hälfte – Gym-Plan + Essensplan",
+    "description": "Wer abnehmen oder Muskeln aufbauen will, braucht beides: Training und Ernährung. Das Komplett-Paket enthält den 12-Wochen Gym-Plan und den 4-Wochen Abnehm-Essensplan – 12,99 € statt 16,98 €. #trainingsplan #essensplan #abnehmen #gymanfänger #fitwerden #neujahrsvorsatz",
+    "lang": "de",
+    "style": "designed",
+    "not_before": "2027-01-06"
   }
 ]
