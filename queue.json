@@ -4618,7 +4618,7 @@
   },
   {
     "slug": "216-home-workout-8-wochen",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075937",
     "product_url": "https://payhip.com/b/9DUPk",
@@ -4626,7 +4626,9 @@
     "description": "Fit werden im Wohnzimmer: 8-Wochen Trainingsplan ohne Geräte mit Level-Test, 3 Level (Einsteiger bis Profi), 16 erklärten Übungen und Trainingstagebuch. Ca. 30 Minuten, 3× pro Woche. PDF zum Sofort-Download. #homeworkout #workoutzuhause #ohnegeräte #fitnesszuhause #trainingsplan #anfänger",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-27"
+    "not_before": "2026-12-27",
+    "pin_id": "1110207745683739689",
+    "posted_at": "2026-12-27T21:03"
   },
   {
     "slug": "217-home-workout-kein-gym",
