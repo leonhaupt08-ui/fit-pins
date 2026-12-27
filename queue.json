@@ -4312,7 +4312,7 @@
   },
   {
     "slug": "191-gymplan-kein-plan-im-gym",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075870",
     "product_url": "https://payhip.com/b/EeGZQ",
@@ -4320,7 +4320,9 @@
     "description": "Schluss mit „irgendwas“ trainieren: Dieser 12-Wochen-Plan sagt dir bei jedem Training genau, welche Übungen, wie viele Sätze und Wiederholungen – und wann du das Gewicht steigerst. PDF mit Checkboxen zum Abhaken.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout #Fitness",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-27"
+    "not_before": "2026-12-27",
+    "pin_id": "1110207745683695215",
+    "posted_at": "2026-12-27T09:03"
   },
   {
     "slug": "192-gymplan-anfaengerinnen",
