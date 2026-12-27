@@ -4374,7 +4374,7 @@
   },
   {
     "slug": "196-rezept-haehnchen-reis-bowl",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075869",
     "product_url": "https://payhip.com/b/o3gbG",
@@ -4382,7 +4382,9 @@
     "description": "Einfaches Meal-Prep-Rezept zum Abnehmen: Hähnchen, Reis und Brokkoli – in 20 Minuten fertig, 485 kcal und 45 g Eiweiß. Eins von 22 Rezepten aus dem 4-Wochen Abnehm-Essensplan.\n\n#Abnehmen #AbnehmenRezepte #Essensplan #GesundEssen #HighProtein #MealPrep #Kalorienarm",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-27"
+    "not_before": "2026-12-27",
+    "pin_id": "1110207745683715242",
+    "posted_at": "2026-12-27T15:03"
   },
   {
     "slug": "197-abnehmen-ohne-hungern-regeln",
