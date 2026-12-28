@@ -4560,7 +4560,7 @@
   },
   {
     "slug": "211-essensplan-ohne-hungern",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075869",
     "product_url": "https://payhip.com/b/o3gbG",
@@ -4568,7 +4568,9 @@
     "description": "Satt werden und trotzdem abnehmen: viel Eiweiß, viel Gemüse, alles schon geplant. 4-Wochen Abnehm-Essensplan mit Rezepten und Einkaufslisten als PDF.\n\n#Abnehmen #Essensplan #Ernährungsplan #AbnehmenOhneHungern #GesundEssen #HighProtein #MealPrep",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-28"
+    "not_before": "2026-12-28",
+    "pin_id": "1110207745683796528",
+    "posted_at": "2026-12-28T15:03"
   },
   {
     "slug": "212-essensplan-frauen-1400-kcal",
