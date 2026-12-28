@@ -4732,7 +4732,7 @@
   },
   {
     "slug": "225-foto-home-workout-wohnzimmer",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075937",
     "product_url": "https://payhip.com/b/9DUPk",
@@ -4740,7 +4740,9 @@
     "description": "Kein Gym, keine Hanteln, keine Ausreden: Mit diesem 8-Wochen-Plan trainierst du zu Hause in ca. 30 Minuten – mit Level-Test, 3 Level und 16 erklärten Übungen. Perfekt für Anfängerinnen. #homeworkout #workoutzuhause #fitnessfrauen #ohnegeräte #abnehmen #trainingsplan",
     "lang": "de",
     "style": "photo-test",
-    "not_before": "2026-12-28"
+    "not_before": "2026-12-28",
+    "pin_id": "1110207745683822460",
+    "posted_at": "2026-12-28T21:03"
   },
   {
     "slug": "226-foto-gym-anfaengerin-plan",
