@@ -4750,7 +4750,7 @@
   },
   {
     "slug": "226-foto-gym-anfaengerin-plan",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075870",
     "product_url": "https://payhip.com/b/EeGZQ",
@@ -4758,7 +4758,9 @@
     "description": "Du stehst im Gym und weißt nicht, was du machen sollst? Der 12-Wochen Gym-Plan sagt dir bei jedem Training genau, welche Übungen, Sätze und Wiederholungen – und wann du steigerst. #gymanfängerin #trainingsplan #fitnessstudio #krafttraining #fitnessfrauen #gymgirl",
     "lang": "de",
     "style": "photo-test",
-    "not_before": "2026-12-29"
+    "not_before": "2026-12-29",
+    "pin_id": "1110207745683912964",
+    "posted_at": "2026-12-29T21:03"
   },
   {
     "slug": "227-foto-abnehmen-ohne-hungern-bowl",
