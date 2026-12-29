@@ -4650,7 +4650,7 @@
   },
   {
     "slug": "218-home-workout-30-minuten-ganzkoerper",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075937",
     "product_url": "https://payhip.com/b/9DUPk",
@@ -4658,7 +4658,9 @@
     "description": "Kniebeuge, Knie-Liegestütze, Glute Bridge, Superman, Plank, Hampelmann – als Zirkel, 3 Runden. Perfekt für Anfänger ohne Geräte. Speichern und nachmachen! Den kompletten 8-Wochen-Plan mit 3 Level findest du über den Link. #homeworkout #workoutzuhause #ohnegeräte #fitnesszuhause #trainingsplan #anfänger",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-29"
+    "not_before": "2026-12-29",
+    "pin_id": "1110207745683882988",
+    "posted_at": "2026-12-29T15:03"
   },
   {
     "slug": "219-home-workout-level-test",
