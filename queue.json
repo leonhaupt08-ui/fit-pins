@@ -4666,7 +4666,7 @@
   },
   {
     "slug": "219-home-workout-level-test",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075937",
     "product_url": "https://payhip.com/b/9DUPk",
@@ -4674,7 +4674,9 @@
     "description": "3 einfache Tests – Liegestütze, Kniebeugen in 60 Sekunden, Plank – und du weißt, ob du mit Level 1, 2 oder 3 startest. Teil des 8-Wochen Home-Workout-Plans ohne Geräte. #homeworkout #workoutzuhause #ohnegeräte #fitnesszuhause #trainingsplan #anfänger",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-30"
+    "not_before": "2026-12-30",
+    "pin_id": "1110207745683972141",
+    "posted_at": "2026-12-30T15:03"
   },
   {
     "slug": "220-10-minuten-workout-zuhause",
