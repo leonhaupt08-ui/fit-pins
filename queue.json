@@ -4352,7 +4352,7 @@
   },
   {
     "slug": "194-gymplan-so-sieht-er-aus",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075870",
     "product_url": "https://payhip.com/b/EeGZQ",
@@ -4360,7 +4360,9 @@
     "description": "Ein Blick ins Innere: Wochenübersicht, Trainingstage zum Abhaken, Übungsanleitungen, Ernährungs-Basics und Fortschritts-Check mit Maßen und Fotos. 16 Seiten PDF für Gym-Anfänger.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout #Fitness",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-30"
+    "not_before": "2026-12-30",
+    "pin_id": "1110207745683953226",
+    "posted_at": "2026-12-30T09:03"
   },
   {
     "slug": "195-gymplan-das-brauchst-du",
