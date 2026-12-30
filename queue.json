@@ -4534,7 +4534,7 @@
     "description": "Ohne Plan trainieren, zu schnell zu schwer, nichts aufschreiben, zu wenig Eiweiß, zu wenig Schlaf – so vermeidest du die typischen Anfängerfehler im Fitnessstudio.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout",
     "lang": "de",
     "style": "designed",
-    "not_before": "2027-01-03"
+    "not_before": "2027-01-08"
   },
   {
     "slug": "209-eiweiss-pro-tag-tabelle",
@@ -4688,7 +4688,7 @@
     "description": "40 Sekunden Übung, 20 Sekunden Pause, 2 Durchgänge: Kniebeuge, Liegestütze, Glute Bridge, Mountain Climbers, Plank. Lieber 10 Minuten als gar nicht! Mehr im 8-Wochen Home-Workout-Plan. #homeworkout #workoutzuhause #ohnegeräte #fitnesszuhause #trainingsplan #anfänger",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-31"
+    "not_before": "2027-01-03"
   },
   {
     "slug": "221-home-workout-das-steckt-drin",
@@ -4777,5 +4777,29 @@
     "lang": "de",
     "style": "photo-test",
     "not_before": "2026-12-30"
+  },
+  {
+    "slug": "228-foto-home-workout-womens-outfits",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814332818565",
+    "product_url": "https://payhip.com/b/9DUPk",
+    "title": "Home Workout Outfit & Plan – fit werden im Wohnzimmer 🖤",
+    "description": "Schwarzes Sport-Set, Matte, 30 Minuten – mehr brauchst du nicht. Mit dem 8-Wochen Home-Workout-Plan trainierst du ohne Geräte zu Hause: Level-Test, 3 Level, 16 erklärte Übungen. #homeworkout #gymoutfit #workoutoutfit #fitnessfrauen #workoutzuhause #trainingsplan",
+    "lang": "de",
+    "style": "photo-test-oldboard",
+    "not_before": "2026-12-31"
+  },
+  {
+    "slug": "229-foto-gym-anfaengerin-womens-outfits",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814332818565",
+    "product_url": "https://payhip.com/b/EeGZQ",
+    "title": "Gym Outfit + Plan: Nie wieder planlos im Fitnessstudio",
+    "description": "Das Outfit sitzt – jetzt fehlt nur noch der Plan. Der 12-Wochen Gym-Plan für Anfängerinnen sagt dir bei jedem Training genau, was du machst und wann du steigerst. #gymoutfit #gymgirl #fitnessoutfit #gymanfängerin #trainingsplan #fitnessfrauen",
+    "lang": "de",
+    "style": "photo-test-oldboard",
+    "not_before": "2027-01-03"
   }
 ]
