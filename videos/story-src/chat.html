@@ -38,6 +38,12 @@ function setup(s){S=s;
  const av=document.getElementById('av');av.textContent=s.ini;av.style.background=s.col;
  document.getElementById('cov').src=s.cover;if(s.ph){document.getElementById('ph').textContent=s.ph;document.getElementById('fic').textContent=s.fic;document.getElementById('cta').textContent=s.cta;}document.getElementById('pl').textContent=s.plan;
  document.getElementById('end').style.setProperty('--c',s.col+'aa');
+ if(s.times){const sounds=[];let seg=0;
+  s.ev.forEach(([k,v],i)=>{const t=s.times[i];
+   if(k==='card'){TL.push({k,v,t,dur:s.cardDur[i]});seg++;return}
+   if(k==='them'||k==='img')TL.push({k:'typing',t:t-0.6,until:t,seg});
+   TL.push({k,v,t,seg});sounds.push([k==='me'?'me':'them',t]);});
+  T_END=s.tEnd;T_TOTAL=s.total;return {total:T_TOTAL,sounds};}
  let t=1.2,seg=0;const sounds=[];
  for(const [k,v] of s.ev){
   if(k==='card'){TL.push({k,v,t,dur:2.0});sounds.push(['card',t]);t+=2.0;seg++;continue}
