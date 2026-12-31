@@ -4806,7 +4806,7 @@
   },
   {
     "slug": "230-en-12-week-gym-plan-beginners",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333084437",
     "product_url": "https://payhip.com/b/njJ94",
@@ -4814,7 +4814,9 @@
     "description": "Stop guessing at the gym: this 12-week beginner workout plan tells you exactly which exercises, sets and reps to do – and when to add weight. 3 phases, 15 exercise guides, nutrition basics and a printable training log. For women and men. #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
     "lang": "en",
     "style": "designed",
-    "not_before": "2026-12-31"
+    "not_before": "2026-12-31",
+    "pin_id": "1110207745684014780",
+    "posted_at": "2026-12-31T01:47"
   },
   {
     "slug": "231-en-stop-guessing-at-the-gym",
