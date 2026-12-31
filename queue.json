@@ -4782,7 +4782,7 @@
   },
   {
     "slug": "228-foto-home-workout-womens-outfits",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814332818565",
     "product_url": "https://payhip.com/b/9DUPk",
@@ -4790,7 +4790,9 @@
     "description": "Schwarzes Sport-Set, Matte, 30 Minuten – mehr brauchst du nicht. Mit dem 8-Wochen Home-Workout-Plan trainierst du ohne Geräte zu Hause: Level-Test, 3 Level, 16 erklärte Übungen. #homeworkout #gymoutfit #workoutoutfit #fitnessfrauen #workoutzuhause #trainingsplan",
     "lang": "de",
     "style": "photo-test-oldboard",
-    "not_before": "2026-12-31"
+    "not_before": "2026-12-31",
+    "pin_id": "1110207745684039033",
+    "posted_at": "2026-12-31T09:03"
   },
   {
     "slug": "229-foto-gym-anfaengerin-womens-outfits",
