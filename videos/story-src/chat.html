@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;width:540px;height:960px;overflow:hidden;font-family:'Inter','Noto Color Emoji',sans-serif;background:#000}
+#app{position:absolute;inset:0;background:#f2f2f7}
+#hook{position:absolute;left:0;right:0;top:0;height:178px;background:#0e0f13;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px 30px;font-family:'Inter Display','Inter','Noto Color Emoji';font-weight:800;font-size:31px;line-height:1.15;letter-spacing:-.01em;z-index:5}
+#head{position:absolute;left:0;right:0;top:178px;height:84px;background:rgba(249,249,251,.97);border-bottom:1px solid #dcdce2;display:flex;align-items:center;gap:13px;padding:0 22px;z-index:4}
+.av{width:50px;height:50px;border-radius:50%;color:#fff;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center}
+.nm{font-weight:700;font-size:20px;color:#111}.on{font-size:14px;color:#2e9d5a;font-weight:600;margin-top:2px}
+#vp{position:absolute;left:0;right:0;top:262px;bottom:86px;overflow:hidden}
+#list{position:absolute;left:0;right:0;top:0;padding:18px 18px 14px;display:flex;flex-direction:column;gap:9px}
+.m{max-width:78%;padding:12px 17px;border-radius:22px;font-size:21px;line-height:1.3;font-weight:500;transform-origin:bottom left;word-wrap:break-word}
+.them{align-self:flex-start;background:#fff;color:#111;border-bottom-left-radius:7px;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+.me{align-self:flex-end;background:#0a84ff;color:#fff;border-bottom-right-radius:7px;transform-origin:bottom right}
+.img{align-self:flex-start;width:70%;border-radius:18px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#fff;transform-origin:bottom left}
+.img img{display:block;width:100%}
+.typing{align-self:flex-start;background:#fff;border-radius:22px;border-bottom-left-radius:7px;padding:15px 18px;display:flex;gap:6px}
+.typing i{width:10px;height:10px;border-radius:50%;background:#9a9aa3;display:block}
+#bar{position:absolute;left:0;right:0;bottom:0;height:86px;background:#f9f9fb;border-top:1px solid #dcdce2;display:flex;align-items:center;padding:0 18px;gap:12px}
+#bar div{flex:1;height:46px;border-radius:23px;border:1px solid #d0d0d6;background:#fff;color:#a0a0a8;font-size:18px;display:flex;align-items:center;padding:0 18px}
+#bar b{width:46px;height:46px;border-radius:50%;background:#0a84ff;display:block}
+#card{position:absolute;inset:0;background:#0e0f13;color:#fff;display:none;align-items:center;justify-content:center;font-family:'Inter Display','Inter';font-weight:900;font-size:54px;letter-spacing:-.03em;z-index:10;text-align:center}
+#end{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,var(--c) 0%,#0e0f13 62%);display:none;flex-direction:column;align-items:center;justify-content:center;color:#fff;z-index:11;text-align:center;padding:40px}
+#end img{width:430px;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+#end h2{font-family:'Inter Display','Inter';font-weight:900;font-size:40px;letter-spacing:-.02em;margin:34px 0 10px;line-height:1.05}
+#end p{font-size:26px;font-weight:700;margin:6px 0;font-family:'Inter','Noto Color Emoji'}
+#end .pill{margin-top:22px;background:#fff;color:#0e0f13;border-radius:40px;padding:14px 30px;font-size:25px;font-weight:800;font-family:'Inter','Noto Color Emoji'}
+</style></head><body><div id="app">
+<div id="hook"></div>
+<div id="head"><div class="av" id="av"></div><div><div class="nm" id="nm"></div><div class="on">online</div></div></div>
+<div id="vp"><div id="list"></div></div>
+<div id="bar"><div>Nachricht</div><b></b></div>
+<div id="card"></div>
+<div id="end"><img id="cov"><h2 id="pl"></h2><p>Fiktive Story – der Plan ist echt 😉</p><div class="pill">👉 Link im Kanal</div></div>
+</div><script>
+let S,TL=[],T_END,T_TOTAL;
+function setup(s){S=s;
+ document.getElementById('hook').textContent=s.hook;
+ document.getElementById('nm').textContent=s.name;
+ const av=document.getElementById('av');av.textContent=s.ini;av.style.background=s.col;
+ document.getElementById('cov').src=s.cover;document.getElementById('pl').textContent=s.plan;
+ document.getElementById('end').style.setProperty('--c',s.col+'aa');
+ let t=1.2,seg=0;const sounds=[];
+ for(const [k,v] of s.ev){
+  if(k==='card'){TL.push({k,v,t,dur:2.0});sounds.push(['card',t]);t+=2.0;seg++;continue}
+  if(k==='them'||k==='img'){TL.push({k:'typing',t,until:t+0.75,seg});t+=0.75}
+  TL.push({k,v,t,seg});sounds.push([k==='me'?'me':'them',t]);
+  t+= k==='img'?2.4:(0.8+[...v].length*0.045);
+ }
+ t+=1.4;T_END=t;T_TOTAL=t+4.5;sounds.push(['end',T_END]);
+ return {total:T_TOTAL,sounds};
+}
+const ease=p=>1-Math.pow(1-p,3);
+function render(t){
+ const card=TL.find(e=>e.k==='card'&&t>=e.t&&t<e.t+e.dur);
+ const C=document.getElementById('card');
+ if(card){C.style.display='flex';C.textContent=card.v;C.style.opacity=Math.min(1,(t-card.t)/0.25,(card.t+card.dur-t)/0.25);}else C.style.display='none';
+ const E=document.getElementById('end');
+ if(t>=T_END){E.style.display='flex';E.style.opacity=Math.min(1,(t-T_END)/0.35);}else E.style.display='none';
+ const lastCard=TL.filter(e=>e.k==='card'&&t>=e.t).length;
+ const L=document.getElementById('list');L.innerHTML='';let last=null,lp=1;
+ for(const e of TL){
+  if(e.k==='card'||e.seg!==lastCard||t<e.t)continue;
+  if(e.k==='typing'&&t>=e.until)continue;
+  const el=document.createElement('div');
+  if(e.k==='typing'){el.className='typing';for(let i=0;i<3;i++){const d=document.createElement('i');d.style.opacity=0.35+0.65*Math.max(0,Math.sin((t*7)-i*0.9));el.appendChild(d)}}
+  else if(e.k==='img'){el.className='img';const im=document.createElement('img');im.src=e.v;el.appendChild(im)}
+  else{el.className='m '+e.k;el.textContent=e.v}
+  const p=ease(Math.min(1,(t-e.t)/0.22));el.style.transform=`scale(${0.6+0.4*p})`;el.style.opacity=Math.min(1,p*1.6);
+  L.appendChild(el);last=el;lp=p;
+ }
+ const vh=document.getElementById('vp').clientHeight;
+ let h=L.scrollHeight;
+ if(last){h=h-last.offsetHeight*(1-lp)}
+ L.style.transform=`translateY(${Math.min(0,vh-h)}px)`;
+}
+</script></body></html>
