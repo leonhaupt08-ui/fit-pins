@@ -4406,7 +4406,7 @@
   },
   {
     "slug": "198-rezept-protein-pancakes",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075869",
     "product_url": "https://payhip.com/b/o3gbG",
@@ -4414,7 +4414,9 @@
     "description": "Protein-Pancakes aus Haferflocken, Ei, Magerquark und Banane – gesundes High-Protein-Frühstück zum Abnehmen in 15 Minuten. Aus dem 4-Wochen Abnehm-Essensplan.\n\n#Abnehmen #AbnehmenRezepte #Essensplan #GesundEssen #HighProtein #MealPrep #Kalorienarm",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-31"
+    "not_before": "2026-12-31",
+    "pin_id": "1110207745684057089",
+    "posted_at": "2026-12-31T15:03"
   },
   {
     "slug": "199-tauschen-statt-hungern",
