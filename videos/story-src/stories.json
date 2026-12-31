@@ -1,45 +1,399 @@
 {
-"gym": {"hook":"POV: Du traust dich seit Monaten nicht ins Gym 😩","name":"Sarah","ini":"S","col":"#ff5a2c","cover":"cov-gym.png","plan":"Der 12-Wochen Gym-Plan","ev":[
- ["me","ich war heute wieder vorm gym… und bin umgedreht 🙈"],
- ["them","warum das denn??"],
- ["me","ich weiß einfach nicht was ich da machen soll"],
- ["me","alle wissen was sie tun und ich steh nur rum"],
- ["them","ging mir am anfang genauso 😂"],
- ["them","ich schick dir meinen plan. da steht jede übung und jeder satz drin"],
- ["img","gym-05c.png"],
- ["me","ok… ich probier's morgen 😬"],
- ["card","12 Wochen später…"],
- ["me","SARAH"],
- ["me","60 kg kniebeuge heute 😭😭"],
- ["them","WAS 😳 in woche 1 warst du bei 20"],
- ["me","und ich geh jetzt sogar gern hin"],
- ["them","siehste 💪🔥"]]},
-"ess": {"hook":"POV: Du hast schon jede Diät abgebrochen 🍕","name":"Mia","ini":"M","col":"#2e9d5a","cover":"cov-ess.png","plan":"Der 4-Wochen Abnehm-Essensplan","ev":[
- ["me","tag 3 der diät und ich hab grad ne ganze pizza gegessen 💀"],
- ["them","welche diät war's diesmal 😂"],
- ["me","nur salat und shakes"],
- ["them","kein wunder, so hält das niemand durch"],
- ["them","ich ess seit 4 wochen ganz normal. pancakes, pasta, bowls"],
- ["me","und nimmst trotzdem ab??"],
- ["them","jap. alles nach plan, sogar mit einkaufsliste"],
- ["img","ess-08c.png"],
- ["me","schick her 🙏"],
- ["card","4 Wochen später…"],
- ["me","MIA. −3 kg 😭"],
- ["me","und ich hatte kein einziges mal hunger"],
- ["them","willkommen im team 🥳"]]},
-"home": {"hook":"POV: Kein Geld fürs Gym, aber du willst fit werden 💸","name":"Jonas","ini":"J","col":"#6b4eff","cover":"cov-home.png","plan":"Das 8-Wochen Home-Workout","ev":[
- ["me","gym kostet 40 € im monat… hab ich grad echt nicht"],
- ["them","brauchst du auch nicht"],
- ["them","ich trainier seit 8 wochen nur im wohnzimmer"],
- ["me","ohne geräte?? bringt das überhaupt was"],
- ["them","am anfang hab ich 3 liegestütze geschafft 😅"],
- ["them","jetzt 25"],
- ["me","wie das denn"],
- ["them","einfacher plan. level-test, 3 level, 30 minuten"],
- ["img","home-05c.png"],
- ["card","8 Wochen später…"],
- ["me","bro… 20 liegestütze am stück 🔥"],
- ["me","und keinen cent fürs gym ausgegeben"],
- ["them","told you 😎"]]}
+ "gym": {
+  "hook": "POV: Du traust dich seit Monaten nicht ins Gym 😩",
+  "name": "Sarah",
+  "ini": "S",
+  "col": "#ff5a2c",
+  "cover": "cov-gym.png",
+  "plan": "Der 12-Wochen Gym-Plan",
+  "ev": [
+   [
+    "me",
+    "ich war heute wieder vorm gym… und bin umgedreht 🙈"
+   ],
+   [
+    "them",
+    "warum das denn??"
+   ],
+   [
+    "me",
+    "ich weiß einfach nicht was ich da machen soll"
+   ],
+   [
+    "me",
+    "alle wissen was sie tun und ich steh nur rum"
+   ],
+   [
+    "them",
+    "ging mir am anfang genauso 😂"
+   ],
+   [
+    "them",
+    "ich schick dir meinen plan. da steht jede übung und jeder satz drin"
+   ],
+   [
+    "img",
+    "gym-05c.png"
+   ],
+   [
+    "me",
+    "ok… ich probier's morgen 😬"
+   ],
+   [
+    "card",
+    "12 Wochen später…"
+   ],
+   [
+    "me",
+    "SARAH"
+   ],
+   [
+    "me",
+    "60 kg kniebeuge heute 😭😭"
+   ],
+   [
+    "them",
+    "WAS 😳 in woche 1 warst du bei 20"
+   ],
+   [
+    "me",
+    "und ich geh jetzt sogar gern hin"
+   ],
+   [
+    "them",
+    "siehste 💪🔥"
+   ]
+  ]
+ },
+ "ess": {
+  "hook": "POV: Du hast schon jede Diät abgebrochen 🍕",
+  "name": "Mia",
+  "ini": "M",
+  "col": "#2e9d5a",
+  "cover": "cov-ess.png",
+  "plan": "Der 4-Wochen Abnehm-Essensplan",
+  "ev": [
+   [
+    "me",
+    "tag 3 der diät und ich hab grad ne ganze pizza gegessen 💀"
+   ],
+   [
+    "them",
+    "welche diät war's diesmal 😂"
+   ],
+   [
+    "me",
+    "nur salat und shakes"
+   ],
+   [
+    "them",
+    "kein wunder, so hält das niemand durch"
+   ],
+   [
+    "them",
+    "ich ess seit 4 wochen ganz normal. pancakes, pasta, bowls"
+   ],
+   [
+    "me",
+    "und nimmst trotzdem ab??"
+   ],
+   [
+    "them",
+    "jap. alles nach plan, sogar mit einkaufsliste"
+   ],
+   [
+    "img",
+    "ess-08c.png"
+   ],
+   [
+    "me",
+    "schick her 🙏"
+   ],
+   [
+    "card",
+    "4 Wochen später…"
+   ],
+   [
+    "me",
+    "MIA. −3 kg 😭"
+   ],
+   [
+    "me",
+    "und ich hatte kein einziges mal hunger"
+   ],
+   [
+    "them",
+    "willkommen im team 🥳"
+   ]
+  ]
+ },
+ "home": {
+  "hook": "POV: Kein Geld fürs Gym, aber du willst fit werden 💸",
+  "name": "Jonas",
+  "ini": "J",
+  "col": "#6b4eff",
+  "cover": "cov-home.png",
+  "plan": "Das 8-Wochen Home-Workout",
+  "ev": [
+   [
+    "me",
+    "gym kostet 40 € im monat… hab ich grad echt nicht"
+   ],
+   [
+    "them",
+    "brauchst du auch nicht"
+   ],
+   [
+    "them",
+    "ich trainier seit 8 wochen nur im wohnzimmer"
+   ],
+   [
+    "me",
+    "ohne geräte?? bringt das überhaupt was"
+   ],
+   [
+    "them",
+    "am anfang hab ich 3 liegestütze geschafft 😅"
+   ],
+   [
+    "them",
+    "jetzt 25"
+   ],
+   [
+    "me",
+    "wie das denn"
+   ],
+   [
+    "them",
+    "einfacher plan. level-test, 3 level, 30 minuten"
+   ],
+   [
+    "img",
+    "home-05c.png"
+   ],
+   [
+    "card",
+    "8 Wochen später…"
+   ],
+   [
+    "me",
+    "bro… 20 liegestütze am stück 🔥"
+   ],
+   [
+    "me",
+    "und keinen cent fürs gym ausgegeben"
+   ],
+   [
+    "them",
+    "told you 😎"
+   ]
+  ]
+ },
+ "en1": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: You've been too scared to go to the gym for months 😩",
+  "name": "Emma",
+  "ini": "E",
+  "ev": [
+   [
+    "me",
+    "went to the gym again today… and turned around at the door 🙈"
+   ],
+   [
+    "them",
+    "wait why??"
+   ],
+   [
+    "me",
+    "i literally don't know what to do in there"
+   ],
+   [
+    "me",
+    "everyone knows what they're doing and i just stand there"
+   ],
+   [
+    "them",
+    "omg same when i started 😂"
+   ],
+   [
+    "them",
+    "here's my plan. every exercise, every set, every rep"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "ok… i'll try it tomorrow 😬"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "EMMA"
+   ],
+   [
+    "me",
+    "i squatted 135 lbs today 😭😭"
+   ],
+   [
+    "them",
+    "WHAT 😳 week 1 you could barely squat the bar"
+   ],
+   [
+    "me",
+    "and i actually LIKE going now"
+   ],
+   [
+    "them",
+    "told you 💪🔥"
+   ]
+  ]
+ },
+ "en2": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: You've been going to the gym for a year and still look the same 😐",
+  "name": "Jake",
+  "ini": "J",
+  "ev": [
+   [
+    "me",
+    "bro i've been lifting for a whole year"
+   ],
+   [
+    "me",
+    "and i look exactly the same 😐"
+   ],
+   [
+    "them",
+    "what's your plan?"
+   ],
+   [
+    "me",
+    "plan? i just do whatever machine is free 😅"
+   ],
+   [
+    "them",
+    "yeah that's the problem 💀"
+   ],
+   [
+    "them",
+    "no plan = no progress. try this, it tells you exactly when to add weight"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "ok i'm giving it 12 weeks"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "dude"
+   ],
+   [
+    "me",
+    "a guy at the gym asked me what i'm doing differently 😭"
+   ],
+   [
+    "them",
+    "what did you say"
+   ],
+   [
+    "me",
+    "\"i finally have a plan\" 😎"
+   ],
+   [
+    "them",
+    "let's gooo 🔥"
+   ]
+  ]
+ },
+ "en3": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: Your gym crush asks what split you're running 😳",
+  "name": "Mike",
+  "ini": "M",
+  "ev": [
+   [
+    "me",
+    "BRO"
+   ],
+   [
+    "me",
+    "she asked me what split i'm running"
+   ],
+   [
+    "them",
+    "and??"
+   ],
+   [
+    "me",
+    "i said \"uhh… arms?\" 💀"
+   ],
+   [
+    "them",
+    "💀💀💀"
+   ],
+   [
+    "them",
+    "ok you need a real plan. here"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "full body first, then upper/lower… ok i got this"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "she asked AGAIN"
+   ],
+   [
+    "me",
+    "told her upper/lower with double progression 😎"
+   ],
+   [
+    "them",
+    "who even are you 😂"
+   ],
+   [
+    "me",
+    "she wants to train together now 👀"
+   ],
+   [
+    "them",
+    "the plan works in more ways than one 🔥"
+   ]
+  ]
+ }
 }

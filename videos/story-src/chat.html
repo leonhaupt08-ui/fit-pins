@@ -27,16 +27,16 @@
 <div id="hook"></div>
 <div id="head"><div class="av" id="av"></div><div><div class="nm" id="nm"></div><div class="on">online</div></div></div>
 <div id="vp"><div id="list"></div></div>
-<div id="bar"><div>Nachricht</div><b></b></div>
+<div id="bar"><div id="ph">Nachricht</div><b></b></div>
 <div id="card"></div>
-<div id="end"><img id="cov"><h2 id="pl"></h2><p>Fiktive Story – der Plan ist echt 😉</p><div class="pill">👉 Link im Kanal</div></div>
+<div id="end"><img id="cov"><h2 id="pl"></h2><p id="fic">Fiktive Story – der Plan ist echt 😉</p><div class="pill" id="cta">👉 Link im Kanal</div></div>
 </div><script>
 let S,TL=[],T_END,T_TOTAL;
 function setup(s){S=s;
  document.getElementById('hook').textContent=s.hook;
  document.getElementById('nm').textContent=s.name;
  const av=document.getElementById('av');av.textContent=s.ini;av.style.background=s.col;
- document.getElementById('cov').src=s.cover;document.getElementById('pl').textContent=s.plan;
+ document.getElementById('cov').src=s.cover;if(s.ph){document.getElementById('ph').textContent=s.ph;document.getElementById('fic').textContent=s.fic;document.getElementById('cta').textContent=s.cta;}document.getElementById('pl').textContent=s.plan;
  document.getElementById('end').style.setProperty('--c',s.col+'aa');
  let t=1.2,seg=0;const sounds=[];
  for(const [k,v] of s.ev){
