@@ -4348,7 +4348,7 @@
     "description": "Muskelaufbau für Gym-Anfänger: 12 Wochen in 3 Phasen – Ganzkörper, dann Oberkörper/Unterkörper, dann schwerer. Mit klarer Steigerungsregel, Eiweiß-Tabelle und Trainingstagebuch. PDF zum Sofort-Download.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout #Fitness",
     "lang": "de",
     "style": "designed",
-    "not_before": "2027-01-05"
+    "not_before": "2027-01-13"
   },
   {
     "slug": "194-gymplan-so-sieht-er-aus",
@@ -4374,7 +4374,7 @@
     "description": "Fester Wochenplan, klare Steigerung, saubere Technik, genug Eiweiß und Fortschritt notieren – alles in einem 12-Wochen Gym-Plan für Anfänger. PDF zum Sofort-Download.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout #Fitness",
     "lang": "de",
     "style": "designed",
-    "not_before": "2026-12-31"
+    "not_before": "2027-01-09"
   },
   {
     "slug": "196-rezept-haehnchen-reis-bowl",
@@ -4510,7 +4510,7 @@
     "description": "Ganzkörper-Trainingsplan für Gym-Anfänger: 6 Übungen, 3× pro Woche, ca. 60 Minuten. Phase 1 aus dem 12-Wochen Gym-Plan für Anfänger.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout",
     "lang": "de",
     "style": "designed",
-    "not_before": "2027-01-01"
+    "not_before": "2027-01-10"
   },
   {
     "slug": "207-gym-steigerungsregel",
@@ -4522,7 +4522,7 @@
     "description": "Doppelte Progression einfach erklärt: erst Wiederholungen steigern, dann Gewicht. Die wichtigste Regel für Gym-Anfänger – aus dem 12-Wochen Gym-Plan.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout",
     "lang": "de",
     "style": "designed",
-    "not_before": "2027-01-02"
+    "not_before": "2027-01-11"
   },
   {
     "slug": "208-gym-5-fehler-anfaenger",
@@ -4546,7 +4546,7 @@
     "description": "Eiweiß pro Tag nach Körpergewicht: 1,6–2 g pro kg. Tabelle von 50 bis 100 kg plus gute Eiweißquellen – für Muskelaufbau und Gym-Anfänger.\n\n#Trainingsplan #GymAnfänger #Fitnessstudio #Krafttraining #Muskelaufbau #Workout",
     "lang": "de",
     "style": "designed",
-    "not_before": "2027-01-04"
+    "not_before": "2027-01-12"
   },
   {
     "slug": "210-essensplan-4-wochen",
@@ -4803,5 +4803,77 @@
     "lang": "de",
     "style": "photo-test-oldboard",
     "not_before": "2027-01-03"
+  },
+  {
+    "slug": "230-en-12-week-gym-plan-beginners",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814333084437",
+    "product_url": "https://payhip.com/b/njJ94",
+    "title": "12-Week Gym Workout Plan for Beginners | Printable PDF",
+    "description": "Stop guessing at the gym: this 12-week beginner workout plan tells you exactly which exercises, sets and reps to do – and when to add weight. 3 phases, 15 exercise guides, nutrition basics and a printable training log. For women and men. #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
+    "lang": "en",
+    "style": "designed",
+    "not_before": "2026-12-31"
+  },
+  {
+    "slug": "231-en-stop-guessing-at-the-gym",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814332818565",
+    "product_url": "https://payhip.com/b/njJ94",
+    "title": "Stop Guessing at the Gym – Beginner Workout Plan for Women",
+    "description": "Got the gym outfit, now get the plan. This 12-week gym plan for beginners gives you a fixed weekly schedule, clear progression and form tips for every exercise. #gymgirl #gymoutfit #gymmotivation #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
+    "lang": "en",
+    "style": "photo",
+    "not_before": "2027-01-01"
+  },
+  {
+    "slug": "232-en-first-gym-workout-full-body",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814332816389",
+    "product_url": "https://payhip.com/b/njJ94",
+    "title": "Your First Gym Workout – Full Body Routine for Beginners",
+    "description": "Beginner full body gym workout: goblet squat, bench press, seated cable row, Romanian deadlift, lateral raises and plank. Save it for your next gym day – this is week 1 of the 12-week plan. #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
+    "lang": "en",
+    "style": "designed",
+    "not_before": "2027-01-02"
+  },
+  {
+    "slug": "233-en-when-to-add-weight-double-progression",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814333084437",
+    "product_url": "https://payhip.com/b/njJ94",
+    "title": "When to Add Weight at the Gym – The Double Progression Rule",
+    "description": "The #1 rule for beginners: pick a weight for 8 clean reps, add 1 rep each workout until you hit 10 in all sets, then add weight and start again. Simple progressive overload that actually works. #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
+    "lang": "en",
+    "style": "designed",
+    "not_before": "2027-01-04"
+  },
+  {
+    "slug": "234-en-5-beginner-gym-mistakes",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814333084437",
+    "product_url": "https://payhip.com/b/njJ94",
+    "title": "5 Beginner Gym Mistakes That Kill Your Results",
+    "description": "No plan, lifting too heavy too soon, not tracking, too little protein and too little sleep – the 5 most common beginner mistakes and how the 12-week gym plan fixes them. #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
+    "lang": "en",
+    "style": "designed",
+    "not_before": "2027-01-05"
+  },
+  {
+    "slug": "235-en-whats-inside-12-week-plan",
+    "status": "queued",
+    "layout": "own-product",
+    "board_id": "1110207814333084437",
+    "product_url": "https://payhip.com/b/njJ94",
+    "title": "What's Inside the 12-Week Gym Plan for Beginners",
+    "description": "3 phases with 3–4 workouts per week, a simple progression rule, 15 exercise guides, a nutrition and protein table and a printable training log. Instant PDF download. #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
+    "lang": "en",
+    "style": "designed",
+    "not_before": "2027-01-06"
   }
 ]

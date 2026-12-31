@@ -55,6 +55,8 @@ Analytics showed that almost all reach comes from the owner's own pins made in t
   1110207814332816389 Equipment, 1110207814333075869 Abnehmen Rezepte, 1110207814333075870
   Trainingsplan für Anfänger, 1110207814333075937 Home Workout ohne Geräte (the last three created 26.12 on
   owner request for the own products; Home-Workout product: payhip.com/b/9DUPk).
+  1110207814333084437 Gym Workout Plan for Beginners (English board, created 31.12; English Gym-Plan product:
+  payhip.com/b/njJ94, entries with `"lang": "en"`).
 
 ## Since 26.12.2026 (owner request): own product – 12-Wochen Gym-Plan (Payhip)
 
