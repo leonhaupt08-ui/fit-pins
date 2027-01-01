@@ -1068,5 +1068,187 @@
   ],
   "tEnd": 50.59,
   "total": 55.50000000000001
+ },
+ "en6": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: You've skipped leg day for a whole year 🦵",
+  "name": "Ryan",
+  "ini": "R",
+  "ev": [
+   [
+    "them",
+    "bro why do you always leave when i do squats 😂"
+   ],
+   [
+    "me",
+    "leg day is optional"
+   ],
+   [
+    "them",
+    "it's literally not 💀"
+   ],
+   [
+    "them",
+    "your upper body is huge and your legs look like toothpicks"
+   ],
+   [
+    "me",
+    "…ok that one hurt"
+   ],
+   [
+    "me",
+    "i just don't know what to do for legs"
+   ],
+   [
+    "them",
+    "here. this plan has leg days built in. squats, RDLs, lunges. no skipping"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "fine. 12 weeks. legs included 😤"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "RYAN"
+   ],
+   [
+    "me",
+    "my jeans don't fit anymore… because of my LEGS 😭"
+   ],
+   [
+    "them",
+    "toothpicks are gone 😳"
+   ],
+   [
+    "me",
+    "and my squat went from the bar to 225"
+   ],
+   [
+    "them",
+    "welcome to leg day 🔥"
+   ]
+  ]
+ },
+ "en6v": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: You've skipped leg day for a whole year 🦵",
+  "name": "Ryan",
+  "ini": "R",
+  "ev": [
+   [
+    "them",
+    "bro why do you always leave when i do squats 😂"
+   ],
+   [
+    "me",
+    "leg day is optional"
+   ],
+   [
+    "them",
+    "it's literally not 💀"
+   ],
+   [
+    "them",
+    "your upper body is huge and your legs look like toothpicks"
+   ],
+   [
+    "me",
+    "…ok that one hurt"
+   ],
+   [
+    "me",
+    "i just don't know what to do for legs"
+   ],
+   [
+    "them",
+    "here. this plan has leg days built in. squats, RDLs, lunges. no skipping"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "fine. 12 weeks. legs included 😤"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "RYAN"
+   ],
+   [
+    "me",
+    "my jeans don't fit anymore… because of my LEGS 😭"
+   ],
+   [
+    "them",
+    "toothpicks are gone 😳"
+   ],
+   [
+    "me",
+    "and my squat went from the bar to 225"
+   ],
+   [
+    "them",
+    "welcome to leg day 🔥"
+   ]
+  ],
+  "times": [
+   5.164,
+   9.428999999999998,
+   12.299999999999999,
+   14.847,
+   18.649,
+   21.306,
+   24.737000000000002,
+   32.316,
+   34.316,
+   38.095,
+   40.562,
+   41.788999999999994,
+   46.291,
+   48.010999999999996,
+   53.299
+  ],
+  "cardDur": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2.267,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tEnd": 55.831999999999994,
+  "total": 60.379999999999995
  }
 }
