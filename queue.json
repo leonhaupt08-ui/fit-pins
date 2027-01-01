@@ -4824,7 +4824,7 @@
   },
   {
     "slug": "231-en-stop-guessing-at-the-gym",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814332818565",
     "product_url": "https://payhip.com/b/njJ94",
@@ -4832,7 +4832,9 @@
     "description": "Got the gym outfit, now get the plan. This 12-week gym plan for beginners gives you a fixed weekly schedule, clear progression and form tips for every exercise. #gymgirl #gymoutfit #gymmotivation #gymworkoutplan #beginnerworkout #gymforbeginners #workoutplan #fitnessplan #gymtips",
     "lang": "en",
     "style": "photo",
-    "not_before": "2027-01-01"
+    "not_before": "2027-01-01",
+    "pin_id": "1110207745684117985",
+    "posted_at": "2027-01-01T09:03"
   },
   {
     "slug": "232-en-first-gym-workout-full-body",
