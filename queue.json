@@ -4696,7 +4696,7 @@
   },
   {
     "slug": "221-home-workout-das-steckt-drin",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075937",
     "product_url": "https://payhip.com/b/9DUPk",
@@ -4704,7 +4704,9 @@
     "description": "Level-Test, 3 Level vom Einsteiger bis Profi, 16 erklärte Übungen, 8 Wochen zum Abhaken, 10-Minuten-Workout und Trainingstagebuch. Ohne Geräte, ohne Fitnessstudio, für Frauen und Männer. #homeworkout #workoutzuhause #ohnegeräte #fitnesszuhause #trainingsplan #anfänger",
     "lang": "de",
     "style": "designed",
-    "not_before": "2027-01-01"
+    "not_before": "2027-01-01",
+    "pin_id": "1110207745684161630",
+    "posted_at": "2027-01-01T21:03"
   },
   {
     "slug": "222-komplett-paket-training-ernaehrung",
