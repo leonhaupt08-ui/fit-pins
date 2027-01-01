@@ -704,5 +704,187 @@
   ],
   "tEnd": 40.91799999999999,
   "total": 45.699999999999996
+ },
+ "en4": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: Your New Year's resolution is \"get fit\"… again 🎆",
+  "name": "Chloe",
+  "ini": "C",
+  "ev": [
+   [
+    "them",
+    "happy new year!! 🎉 any resolutions?"
+   ],
+   [
+    "me",
+    "get fit. for real this time"
+   ],
+   [
+    "them",
+    "you said that last year 💀"
+   ],
+   [
+    "me",
+    "and the year before that… i know 😩"
+   ],
+   [
+    "me",
+    "i always quit after like 2 weeks"
+   ],
+   [
+    "them",
+    "because you never had a plan"
+   ],
+   [
+    "them",
+    "try this one. it tells you exactly what to do every single workout"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "ok. 12 weeks. no excuses"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "CHLOE"
+   ],
+   [
+    "me",
+    "36 workouts done. i missed only 2"
+   ],
+   [
+    "them",
+    "wait WHAT 😳"
+   ],
+   [
+    "me",
+    "first resolution i've EVER kept 😭"
+   ],
+   [
+    "them",
+    "so proud of you 🥹💪"
+   ]
+  ]
+ },
+ "en4v": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: Your New Year's resolution is \"get fit\"… again 🎆",
+  "name": "Chloe",
+  "ini": "C",
+  "ev": [
+   [
+    "them",
+    "happy new year!! 🎉 any resolutions?"
+   ],
+   [
+    "me",
+    "get fit. for real this time"
+   ],
+   [
+    "them",
+    "you said that last year 💀"
+   ],
+   [
+    "me",
+    "and the year before that… i know 😩"
+   ],
+   [
+    "me",
+    "i always quit after like 2 weeks"
+   ],
+   [
+    "them",
+    "because you never had a plan"
+   ],
+   [
+    "them",
+    "try this one. it tells you exactly what to do every single workout"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "ok. 12 weeks. no excuses"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "CHLOE"
+   ],
+   [
+    "me",
+    "36 workouts done. i missed only 2"
+   ],
+   [
+    "them",
+    "wait WHAT 😳"
+   ],
+   [
+    "me",
+    "first resolution i've EVER kept 😭"
+   ],
+   [
+    "them",
+    "so proud of you 🥹💪"
+   ]
+  ],
+  "times": [
+   6.230999999999999,
+   9.273,
+   12.383999999999999,
+   14.671,
+   17.45,
+   20.78,
+   23.900000000000002,
+   29.349000000000004,
+   31.349000000000004,
+   34.589000000000006,
+   36.669000000000004,
+   37.791000000000004,
+   41.69500000000001,
+   43.21300000000001,
+   46.49900000000001
+  ],
+  "cardDur": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1.88,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tEnd": 48.88400000000001,
+  "total": 53.74000000000001
  }
 }
