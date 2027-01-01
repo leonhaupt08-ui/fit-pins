@@ -1,0 +1,5 @@
+videos/story-src/fr_*/
+videos/story-src/*.wav
+videos/story-src/*.npy
+videos/story-src/*_vo.mp3
+videos/story-src/*_snd.json

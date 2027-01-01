@@ -886,5 +886,187 @@
   ],
   "tEnd": 48.88400000000001,
   "total": 53.74000000000001
+ },
+ "en5": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: You do 2 hours of cardio every day and nothing changes 🏃‍♀️",
+  "name": "Jess",
+  "ini": "J",
+  "ev": [
+   [
+    "me",
+    "2 hours on the treadmill again today 😮‍💨"
+   ],
+   [
+    "me",
+    "and i STILL look exactly the same"
+   ],
+   [
+    "them",
+    "do you ever lift weights?"
+   ],
+   [
+    "me",
+    "no way, i don't wanna get bulky"
+   ],
+   [
+    "them",
+    "girl 💀 that's not how it works"
+   ],
+   [
+    "them",
+    "lifting is what gives you shape. cardio alone won't"
+   ],
+   [
+    "them",
+    "start with this. 3–4 workouts a week, way less time than your cardio"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "fine… but if i get huge it's your fault 😂"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "JESS"
+   ],
+   [
+    "me",
+    "my jeans fit looser and i'm stronger than ever"
+   ],
+   [
+    "them",
+    "and bulky? 👀"
+   ],
+   [
+    "me",
+    "not even a little 😭 why did nobody tell me"
+   ],
+   [
+    "them",
+    "told you 💪"
+   ]
+  ]
+ },
+ "en5v": {
+  "col": "#ff5a2c",
+  "cover": "cov-gym-en.png",
+  "plan": "The 12-Week Gym Plan for Beginners",
+  "ph": "iMessage",
+  "fic": "Fictional story – the plan is real 😉",
+  "cta": "👉 Link on my channel",
+  "hook": "POV: You do 2 hours of cardio every day and nothing changes 🏃‍♀️",
+  "name": "Jess",
+  "ini": "J",
+  "ev": [
+   [
+    "me",
+    "2 hours on the treadmill again today 😮‍💨"
+   ],
+   [
+    "me",
+    "and i STILL look exactly the same"
+   ],
+   [
+    "them",
+    "do you ever lift weights?"
+   ],
+   [
+    "me",
+    "no way, i don't wanna get bulky"
+   ],
+   [
+    "them",
+    "girl 💀 that's not how it works"
+   ],
+   [
+    "them",
+    "lifting is what gives you shape. cardio alone won't"
+   ],
+   [
+    "them",
+    "start with this. 3–4 workouts a week, way less time than your cardio"
+   ],
+   [
+    "img",
+    "engym-05c.png"
+   ],
+   [
+    "me",
+    "fine… but if i get huge it's your fault 😂"
+   ],
+   [
+    "card",
+    "12 weeks later…"
+   ],
+   [
+    "me",
+    "JESS"
+   ],
+   [
+    "me",
+    "my jeans fit looser and i'm stronger than ever"
+   ],
+   [
+    "them",
+    "and bulky? 👀"
+   ],
+   [
+    "me",
+    "not even a little 😭 why did nobody tell me"
+   ],
+   [
+    "them",
+    "told you 💪"
+   ]
+  ],
+  "times": [
+   6.2589999999999995,
+   8.309999999999999,
+   11.609999999999998,
+   13.669999999999998,
+   16.57,
+   19.950000000000003,
+   24.690000000000005,
+   30.310000000000006,
+   32.31,
+   36.13,
+   38.47,
+   39.438,
+   43.43000000000001,
+   45.010000000000005,
+   48.870000000000005
+  ],
+  "cardDur": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2.1399999999999997,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tEnd": 50.59,
+  "total": 55.50000000000001
  }
 }
