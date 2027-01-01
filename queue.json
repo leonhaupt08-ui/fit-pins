@@ -4592,7 +4592,7 @@
   },
   {
     "slug": "213-essensplan-maenner",
-    "status": "queued",
+    "status": "posted",
     "layout": "own-product",
     "board_id": "1110207814333075869",
     "product_url": "https://payhip.com/b/o3gbG",
@@ -4600,7 +4600,9 @@
     "description": "Abnehmen für Männer: ca. 1.900 kcal mit über 110 g Eiweiß pro Tag, damit die Muskeln bleiben. 4-Wochen-Essensplan mit Rezepten, Einkaufslisten und Meal-Prep-Tipps.\n\n#Abnehmen #Essensplan #Ernährungsplan #AbnehmenOhneHungern #GesundEssen #HighProtein #MealPrep",
     "lang": "de",
     "style": "designed",
-    "not_before": "2027-01-01"
+    "not_before": "2027-01-01",
+    "pin_id": "1110207745684134874",
+    "posted_at": "2027-01-01T15:03"
   },
   {
     "slug": "214-essensplan-das-steckt-drin",
