@@ -18,6 +18,8 @@ Never repeat the same set + format twice in a row. Keep it funny, short (25–35
 Last line is always the CTA: "... My 12-week gym plan ... Link on my channel!" (end card shows the cover).
 
 ## Each run
+0. Owner request (02.01.): on 02.01.2027 (Berlin) make NO new episode – only upload a file still listed in
+   `videos/ready.json`, otherwise stop. From 03.01. normal: 2 new episodes per day.
 1. `git pull`. Read `videos/yt_log.json`. If a video was already uploaded by claude in the last 4 hours, stop.
    If `videos/ready.json` lists a rendered, not yet uploaded file, upload that one (step 5) instead of making a new one.
 2. Write ONE new episode `videos/coach-src/ep_cN.json` (next free N; copy the structure of ep_c2.json).
