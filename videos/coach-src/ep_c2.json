@@ -1,0 +1,13 @@
+{"key":"c2","set":"gym","sign":"GYM MISTAKES","signIcons":"⚠️ ⚠️ ⚠️","host":"coach","key_music":"G","bpm":110,
+"cast":{"coach":{"preset":"coach","x":-0.95,"voice":"SOYHLrjzK2X1ezoPC6cr"},
+        "newbie":{"preset":"newbie","x":0.95,"voice":"TX3LPaxmHKxFdv7VOQHJ"},
+        "bro":{"preset":"bro","x":2.9,"z":-0.6,"voice":"IKne3meq5aSn9XLyUdCD"}},
+"lines":[
+ {"who":"coach","text":"Let's rate your gym mistakes!","shot":"wide","poses":[{"p":"wave"}]},
+ {"who":"coach","text":"Rounded back, knees caving in... my spine hurts just watching!","shot":"med","focus":"newbie","pre":0.4,"acts":[{"who":"newbie","act":"squat_bad"}],"poses":[{"p":"facepalm","at":0.3}],"stamp":{"text":"❌ WRONG","ok":false,"at":0.2},"brow":-0.6},
+ {"who":"newbie","text":"But I saw it on TikTok!","shot":"close","poses":[{"p":"shrug"}]},
+ {"who":"coach","text":"Chest up, knees out, sit back like there's a chair behind you.","shot":"med","focus":"newbie","acts":[{"who":"newbie","act":"squat","extra":1.2}],"poses":[{"p":"point"}],"stamp":{"text":"✅ RIGHT","ok":true,"at":0.75}},
+ {"who":"bro","text":"Bro, watch this. Forty kilo curls!","shot":"med","focus":"bro","pre":0.3,"acts":[{"who":"bro","act":"curl_bad","extra":3.2}]},
+ {"who":"coach","text":"That's not a curl, that's a dance move! Drop the weight and control it.","shot":"close","poses":[{"p":"facepalm"},{"p":"point","at":0.55}],"stamp":{"text":"❌ EGO LIFTING","ok":false,"at":0.15},"brow":-0.6},
+ {"who":"coach","text":"Want every exercise done right? My 12-week gym plan shows you how. Link on my channel!","shot":"med","focus":"coach","poses":[{"p":"point"},{"p":"thumbs","at":0.6}]}
+]}
