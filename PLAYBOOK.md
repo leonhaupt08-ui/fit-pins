@@ -58,6 +58,12 @@ Analytics showed that almost all reach comes from the owner's own pins made in t
   1110207814333084437 Gym Workout Plan for Beginners (English board, created 31.12; English Gym-Plan product:
   payhip.com/b/njJ94, entries with `"lang": "en"`).
 
+## Since 05.01.2027 (owner decision 02.01.): Zapier Free plan – 1 pin per day
+Zapier trial ended 01.01.; Free plan = 100 tasks/month, and from 05.01. every Zapier call costs 1 task.
+Budget: 2 YouTube uploads/day (~62) + 1 pin/day (~31). So from 05.01.: post **max 1 pin per day, only in
+the 9:00 run**; the 15:00 and 21:00 runs post nothing. English entries first (if not_before reached).
+No verification GET after posting (save the returned id). Never retry more than once.
+
 ## Since 26.12.2026 (owner request): own product – 12-Wochen Gym-Plan (Payhip)
 
 The owner sells own digital products on Payhip (no affiliate label needed).

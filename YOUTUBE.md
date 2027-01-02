@@ -36,13 +36,14 @@ Last line is always the CTA: "... My 12-week gym plan ... Link on my channel!" (
    (`-framerate 30 -i fr_cN/%05d.jpg -i cN.wav -c:v libx264 -pix_fmt yuv420p -profile:v high -crf 20 -c:a aac -b:a 160k -shortest -movflags +faststart`).
    If credits < 8: make no video, tell the owner credits are low (3D episodes need voices).
 4. Save as `videos/Coach-N-<slug>.mp4`, commit ep json + res json + mp4 (never fr_*, wav, mp3), push, wait ~90 s.
-5. Upload with Zapier `youtube_upload_video`: video = https://leonhaupt08-ui.github.io/fit-pins/videos/<file>,
-   privacy_status "private", made_for_kids false, default_language/default_audio_language "en", category_id "17",
-   tags, title (< 70 chars, ends "#shorts"), description (hook line, a comment prompt like
-   "Drop your worst … in the comments 👇", "👉 12-Week Gym Plan for Beginners: link on my channel", 5–7 hashtags).
-6. Then `_zap_raw_request` PUT https://www.googleapis.com/youtube/v3/videos?part=status with body
-   {"id":"<id>","status":{"privacyStatus":"public","selfDeclaredMadeForKids":false,"embeddable":true,
-   "publicStatsViewable":true,"license":"youtube","containsSyntheticMedia":true}}.
+5. Upload with Zapier `youtube_upload_video` (exactly ONE Zapier call per video – Free plan, 100 tasks/month,
+   owner decision 02.01.): video = https://leonhaupt08-ui.github.io/fit-pins/videos/<file>,
+   privacy_status "public" (directly, no second PUT call), made_for_kids false, default_language/default_audio_language "en",
+   category_id "17", notify_subscribers true, tags, title (< 70 chars, ends "#shorts"), description (hook line, a comment prompt like
+   "Drop your worst … in the comments 👇", "👉 12-Week Gym Plan for Beginners: link on my channel", 5–7 hashtags,
+   and the line "Animated cartoon – AI voices"). No synthetic-media PUT (obviously animated cartoon, not realistic).
+   If the upload is throttled/fails: do not retry in this run; leave it in ready.json for the next run and tell the owner.
+6. (removed – no extra status call)
 7. Append to yt_log.json (story cN, format, set), remove the file from ready.json, commit + push.
    Report briefly in German: title, link, credits left.
 
