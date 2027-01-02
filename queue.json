@@ -4420,7 +4420,7 @@
  },
  {
   "slug": "199-tauschen-statt-hungern",
-  "status": "queued",
+  "status": "posted",
   "layout": "own-product",
   "board_id": "1110207814333075869",
   "product_url": "https://payhip.com/b/o3gbG",
@@ -4428,7 +4428,9 @@
   "description": "Cola Zero statt Cola, Skyr statt Fruchtjoghurt, Ofen-Kartoffeln statt Pommes: kleine Wechsel, große Wirkung beim Abnehmen. Mehr Tipps und ein fertiger Plan im 4-Wochen Abnehm-Essensplan.\n\n#Abnehmen #AbnehmenRezepte #Essensplan #GesundEssen #HighProtein #MealPrep #Kalorienarm",
   "lang": "de",
   "style": "designed",
-  "not_before": "2027-01-02"
+  "not_before": "2027-01-02",
+  "posted_at": "2027-01-02T15:04",
+  "pin_id": "1110207745684220486"
  },
  {
   "slug": "200-rezept-chili-con-carne",
