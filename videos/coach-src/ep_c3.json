@@ -1,0 +1,14 @@
+{"key":"c3","set":"home","sign":"NO GYM? NO EXCUSE","signIcons":"🏠 🏠 🏠","host":"coach","key_music":"F","bpm":100,
+"cast":{"coach":{"preset":"coach","x":-1.4,"voice":"SOYHLrjzK2X1ezoPC6cr"},
+        "mom":{"preset":"mom","x":0,"voice":"EXAVITQu4vr4xnSDxMaL"},
+        "grandpa":{"preset":"grandpa","x":1.4,"voice":"bIHbv24MWmeRgasZH58o"}},
+"lines":[
+ {"who":"coach","text":"Today I'm visiting people who say they can't work out!","shot":"wide","poses":[{"p":"wave"}]},
+ {"who":"mom","text":"I have three kids. I don't have time for the gym!","shot":"med","phone":true,"brow":0.5},
+ {"who":"coach","text":"Good news: you don't need a gym. Twenty minutes, right here in your living room.","shot":"med","focus":"mom","poses":[{"p":"point"},{"p":"hips","at":0.6}]},
+ {"who":"mom","text":"Okay, fine... like this?","shot":"med","acts":[{"who":"mom","act":"jacks","extra":1.6}],"stamp":{"text":"✅ 20 MIN","ok":true,"at":0.6}},
+ {"who":"grandpa","text":"I'm seventy-two. I'm too old for this.","shot":"close","poses":[{"p":"cross"}]},
+ {"who":"coach","text":"Too old? Squats are exactly what keep you getting up off that sofa!","shot":"med","focus":"grandpa","poses":[{"p":"point"}],"brow":-0.4},
+ {"who":"grandpa","text":"Hmm. Not bad, actually!","shot":"med","acts":[{"who":"grandpa","act":"squat","extra":1.4}],"stamp":{"text":"✅ STRONG","ok":true,"at":0.5}},
+ {"who":"coach","text":"Ready for the next level? My 12-week gym plan shows you every workout. Link on my channel!","shot":"med","focus":"coach","poses":[{"p":"point"},{"p":"thumbs","at":0.6}],"acts":[{"who":"mom","act":"celebrate","extra":3},{"who":"grandpa","act":"celebrate","extra":3}]}
+]}

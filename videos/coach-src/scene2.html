@@ -150,7 +150,7 @@ function applyAct(c,act,t,t0){const L=c.legs,ph=(t-t0);let arms=null;c.dbR.visib
  else if(act==='celebrate'){const j=Math.abs(Math.sin(ph*Math.PI*2*1.1));c.root.position.y=0.18*j;arms=[0,-2.5+0.3*j,0,0,0,2.5-0.3*j,0,0]}
  else if(act==='tired'){c.body.rotation.x=0.45;by=0.58;arms=[-0.4,-0.1,0,0,-0.4,0.1,0,0]}
  c.body.position.y=by+0.012*Math.sin(t*3.2);return arms}
-const shotDef=(s,x)=>({med:[[x,1.85,6.6],[x,2.2,0]],close:[[x,2.15,4.4],[x,2.25,0]],wide:[[x,2.0,10.2],[x,2.1,0]],low:[[x,1.2,5.6],[x,1.9,0]]}[s]);
+const shotDef=(s,x)=>({med:[[x,1.85,6.6],[x,2.2,0]],close:[[x,2.15,4.4],[x,2.25,0]],wide:[[x,2.1,13.5],[x,1.9,0]],low:[[x,1.2,5.6],[x,1.9,0]]}[s]);
 window.renderAt=t=>{
  for(const [k,c] of Object.entries(CH)){const d=TL.ch[k];
   const act=inI(d.act,t);const arms=applyAct(c,act?act[2]:null,t,act?act[0]:0);
